@@ -70,7 +70,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "notes": "Funding, eligibility and CSC deadline checked against the CSC's official page."
   },
   "warnings": [
@@ -312,7 +312,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "notes": "Coverage and portal verified from the official 2026/27 announcement. The 2027/28 cycle dates are not yet confirmed."
   },
   "warnings": [
@@ -395,7 +395,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -826,13 +826,13 @@
   "documents": null,
   "dates": {
    "cycle": "2027/28",
-   "cycleConfirmed": false,
+   "cycleConfirmed": true,
    "opens": null,
-   "deadline": null,
-   "deadlineNote": "The 2027/28 application window has not been confirmed on this site yet. Channels (embassy/agency vs. university) have different deadlines.",
+   "deadline": "2027-01-05",
+   "deadlineNote": "Deadline shown is for Pakistani applicants through HEC (Type-A, HEC nomination): Tuesday 5 January 2027, 4:00 PM Pakistan Standard Time, with 61 seats (25 bachelor's, 21 master's, 15 PhD). You must submit on both the HEC portal and Campus China. Other channels (other embassies, university Type-B) have their own deadlines.",
    "programStart": "September"
   },
-  "statusOverride": "unconfirmed",
+  "statusOverride": null,
   "procedure": [
    "Decide on your channel: bilateral (through the Chinese embassy or your national agency) or a designated Chinese university.",
    "Register and complete the online application on the official Campus China platform.",
@@ -846,12 +846,16 @@
     {
      "label": "Campus China (official CSC portal)",
      "url": "https://www.campuschina.org/"
+    },
+    {
+     "label": "HEC — Chinese Government Scholarship Program 2027-28 (Pakistan)",
+     "url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/default.aspx"
     }
    ]
   },
   "verification": {
    "level": "needs-verification",
-   "lastChecked": "2026-10-18",
+   "lastChecked": "2026-11-30",
    "notes": "Official portal identified, but coverage details and current dates were not verified in this check."
   },
   "warnings": [
@@ -2101,7 +2105,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-17",
+   "lastChecked": "2026-11-30",
    "notes": "Funding, requirements and Fall 2027 dates checked on MBZUAI's official admission page."
   }
  },
@@ -3148,7 +3152,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "notes": "Deadline, eligibility, eligible countries, funding and portal checked on the CSC's official page."
   },
   "warnings": [

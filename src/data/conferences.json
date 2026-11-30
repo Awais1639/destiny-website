@@ -271,7 +271,7 @@
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-11-30",
         "notes": "EGU27 dates from the official meeting site; the 2027 support deadline could not be read this time, so the EGU26 terms are shown for reference."
       },
       "warnings": [
@@ -897,7 +897,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-11-30",
         "notes": "Eligibility, dates and the alumni-only rule for Policy Forum rounds from the ICANN Fellowship page."
       },
       "warnings": [
@@ -999,7 +999,7 @@
       ],
       "support": "full",
       "event": {
-        "start": "2027-07-03",
+        "start": "2027-07-01",
         "end": "2027-07-07",
         "location": "YSF in Pärnu, Estonia, then the FEBS Congress in Riga, Latvia",
         "online": false
@@ -1017,7 +1017,7 @@
         "cycleConfirmed": true,
         "opens": "2026-11-01",
         "deadline": "2026-12-09",
-        "deadlineNote": "YSF applications close 9 December 2026. The FEBS Congress runs 3–7 July 2027 in Riga; the YSF takes place just before it in Pärnu (exact YSF dates on the FEBS website).",
+        "deadlineNote": "YSF applications close 9 December 2026, 23:59 CET; results in February 2027. The YSF runs 1–3 July 2027 in Pärnu, Estonia, followed by the FEBS Congress, 3–7 July 2027 in Riga.",
         "programStart": "July 2027"
       },
       "procedure": [
@@ -1040,7 +1040,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-11-30",
         "notes": "Deadline and Congress dates from febs.org; YSF location and 2026 coverage from the FEBS Network."
       }
     },
@@ -1706,7 +1706,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-11-30",
         "notes": "Rules from the 2026 edition. 2027 dates (12–18 May; main conference 14–16 May) and venue from us.pycon.org/2027; no 2027 travel-grant page yet (checked 2026-11-27)."
       }
     },
