@@ -37,7 +37,7 @@ jobs:
           cache: npm
       - run: npm ci
       # Blog photos (free Unsplash/Pexels images named in each post) are downloaded here and served from our own site.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             public/blog-img
@@ -116,7 +116,7 @@ jobs:
       - name: Unchanged since the last upload?
         id: same
         if: env.FP != 'always'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .uploaded
           key: uploaded-${{ matrix.part.id }}-${{ env.FP }}
@@ -165,7 +165,7 @@ jobs:
         if: env.FP != 'always' && steps.same.outputs.cache-hit != 'true' && (steps.up.outcome == 'success' || steps.retry.outcome == 'success')
         run: mkdir -p .uploaded && echo "$FP" > .uploaded/fp
       - if: env.FP != 'always' && steps.same.outputs.cache-hit != 'true' && (steps.up.outcome == 'success' || steps.retry.outcome == 'success')
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .uploaded
           key: uploaded-${{ matrix.part.id }}-${{ env.FP }}
