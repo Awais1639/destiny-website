@@ -115,7 +115,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-02",
     "notes": "From ISTA’s PhD application page and graduate school homepage."
    }
   },
@@ -1839,7 +1839,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-02",
     "notes": "From KAUST’s admission timelines page (2026–2027)."
    }
   },
@@ -2157,9 +2157,9 @@
    "dates": {
     "cycle": "2027 intake",
     "cycleConfirmed": true,
-    "opens": null,
+    "opens": "2026-11-02",
     "deadline": "2026-12-11",
-    "deadlineNote": "Deadline 11 December 2026 at 17:00 Irish time; awards start 1 October 2027.",
+    "deadlineNote": "Call opened 2 November 2026; deadline 11 December 2026 at 17:00 Irish time. Applications are submitted by the lead supervisor through UCC Pure. Awards start 1 October 2027.",
     "programStart": "1 October 2027"
    },
    "procedure": [
@@ -2178,7 +2178,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-02",
     "notes": "From the UCC Futures Scholars Programme (GoI) call document."
    }
   },
@@ -2397,7 +2397,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-02",
     "notes": "From Stanford Computer Science’s PhD funding page; dates re-confirmed on the graduate application deadlines page (cs.stanford.edu/admissions-graduate-application-deadlines)."
    }
   },
