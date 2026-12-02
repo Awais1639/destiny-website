@@ -320,7 +320,7 @@
         "cycleConfirmed": true,
         "opens": "2027-01-13",
         "deadline": "2027-03-10",
-        "deadlineNote": "The 2027 round opens 13 January 2027 and closes 10 March 2027; decisions expected 23 August 2027.",
+        "deadlineNote": "The 2027 round opens 13 January 2027 and closes 10 March 2027; decision by 31 August 2027.",
         "programStart": null
       },
       "procedure": [
@@ -334,13 +334,17 @@
           {
             "label": "Royal Society — Newton International Fellowships",
             "url": "https://royalsociety.org/grants/newton-international/"
+          },
+          {
+            "label": "Royal Society — Application dates",
+            "url": "https://royalsociety.org/grants/application-dates/"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-23",
-        "notes": "From the Royal Society Newton International Fellowships page."
+        "lastChecked": "2026-12-02",
+        "notes": "Dates from the Royal Society application-dates page (schemes opening in 2027); eligibility and funding from the Newton International Fellowships page."
       }
     },
     {
