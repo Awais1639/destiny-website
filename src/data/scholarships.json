@@ -147,7 +147,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-12-04",
    "notes": "Deadline and coverage taken from a university notice and British Council page. Confirm details on chevening.org."
   },
   "warnings": [
@@ -312,7 +312,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-02",
+   "lastChecked": "2026-12-04",
    "notes": "Coverage and portal verified from the official 2026/27 announcement. The 2027/28 cycle dates are not yet confirmed."
   },
   "warnings": [
@@ -395,7 +395,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-02",
+   "lastChecked": "2026-12-04",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -547,7 +547,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-12-04",
    "notes": "Pakistan application dates verified on the embassy page. Benefit amounts are not reproduced here — read the official guidelines."
   },
   "warnings": [
@@ -850,13 +850,17 @@
     {
      "label": "HEC — Chinese Government Scholarship Program 2027-28 (Pakistan)",
      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/default.aspx"
+    },
+    {
+     "label": "HEC — Chinese Government Scholarship Program 2027-28 announcement",
+     "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/CGS.aspx"
     }
    ]
   },
   "verification": {
    "level": "needs-verification",
-   "lastChecked": "2026-11-30",
-   "notes": "Official portal identified, but coverage details and current dates were not verified in this check."
+   "lastChecked": "2026-12-04",
+   "notes": "HEC deadline (5 January 2027, 4:00 PM PST) and 61 seats (25 bachelor's, 21 master's, 15 PhD) confirmed on the HEC 2027-28 announcement; coverage details not re-verified in this check."
   },
   "warnings": [
    "Funding level depends on the scholarship category — do not assume full funding.",
@@ -1165,7 +1169,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-12-04",
    "notes": "Eligibility, levels and 2026 dates checked on ANSO's official call. Coverage amounts and the 2027 call not confirmed."
   }
  },
@@ -3152,7 +3156,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-04",
    "notes": "Deadline, eligibility, eligible countries, funding and portal checked on the CSC's official page."
   },
   "warnings": [

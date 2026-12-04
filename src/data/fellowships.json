@@ -604,7 +604,7 @@
         "cycleConfirmed": true,
         "opens": "2026-12-07",
         "deadline": null,
-        "deadlineNote": "The next call opens on 7 December 2026 and has no fixed closing date: it closes once 120 applications are received (90 prospective leaders, 30 postdocs). Register in advance and apply early. Host statements are due by 1 March.",
+        "deadlineNote": "The next call opens on 7 December 2026 and has no fixed closing date: it closes once the maximum number of applications is received (105 for prospective leaders, 35 for postdocs, according to the programme information as of 11/2026). Register in advance and apply early. Host statements are due by 1 March.",
         "programStart": null
       },
       "procedure": [
@@ -624,13 +624,25 @@
           {
             "label": "Humboldt Foundation — travel lump sums by country (lists Pakistan)",
             "url": "https://www.humboldt-foundation.de/fileadmin/Bewerben/Foerderung_waehrend_Aufenthalt/Internationales-Klimaschutzstipendium/iks_reisekostenpauschalen.pdf"
+          },
+          {
+            "label": "Humboldt — programme information (as of 11/2026)",
+            "url": "https://www.humboldt-foundation.de/fileadmin/Bewerben/Programme/Internationales-Klimaschutzstipendium/icf_programme_information.pdf"
+          },
+          {
+            "label": "Humboldt — programme information for postdocs (as of 11/2026)",
+            "url": "https://www.humboldt-foundation.de/fileadmin/Bewerben/Programme/Internationales-Klimaschutzstipendium/icf_programme_information_postdocs.pdf"
+          },
+          {
+            "label": "Humboldt — information event (call starts 7 December 2026)",
+            "url": "https://www.humboldt-foundation.de/en/connect/international-climate-protection-fellowship-information-event-2026-11-17"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-25",
-        "notes": "Call dates, amounts and eligibility from the Humboldt programme page."
+        "lastChecked": "2026-12-04",
+        "notes": "Opening date (7 December 2026) from the Humboldt information-event page; application caps (105 / 35) from the programme information PDFs as of 11/2026."
       },
       "warnings": [
         "The call closes as soon as the application cap is reached — there may be very little time after 7 December."

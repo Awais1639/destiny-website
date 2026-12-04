@@ -57,7 +57,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-25",
+        "lastChecked": "2026-12-04",
         "notes": "Dates, eligibility and support from the official HLF FAQ."
       },
       "warnings": [],
@@ -406,8 +406,8 @@
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-11-25",
-        "notes": "Dates and venue from the IAU; grant details not yet published."
+        "lastChecked": "2026-12-04",
+        "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grants cover the registration fee and other costs (amounts not published)."
       },
       "warnings": [],
       "addedOn": "2026-11-19",
@@ -826,7 +826,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-04",
         "notes": "Eligibility, deadline and coverage from the official competition page."
       },
       "warnings": [
@@ -873,7 +873,7 @@
         "cycleConfirmed": true,
         "opens": "2026-11-05",
         "deadline": "2026-12-05",
-        "deadlineNote": "ICANN89 applications close 5 December 2026, 23:59 UTC (alumni only); selected fellows announced 16 February 2027. First-time applicants: watch for the next Community Forum or Annual General Meeting round.",
+        "deadlineNote": "ICANN89 applications close 5 December 2026, 23:59 UTC (alumni only); selected fellows announced 16 February 2027. First-time applicants: the ICANN90 Annual General Meeting round (Adelaide, Australia, 30 October – 4 November 2027) opens 22 March 2027 and closes 22 April 2027, 23:59 UTC.",
         "programStart": "14 June 2027"
       },
       "procedure": [
@@ -897,7 +897,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-04",
         "notes": "Eligibility, dates and the alumni-only rule for Policy Forum rounds from the ICANN Fellowship page."
       },
       "warnings": [
@@ -1040,8 +1040,8 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-30",
-        "notes": "Deadline and Congress dates from febs.org; YSF location and 2026 coverage from the FEBS Network."
+        "lastChecked": "2026-12-04",
+        "notes": "Deadline (9 Dec 2026, 23:59 CET) and YSF/Congress dates from febscongress.org/ysf-applications."
       }
     },
     {
@@ -1821,7 +1821,7 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "The Forum is held every two years; the 2025 edition took applications 13 January – 15 April 2025 for a November forum. HKLF has confirmed a 2027 Forum — expect the call around January 2027.",
+        "deadlineNote": "The Forum is held every two years; the 2025 edition took applications 13 January – 15 April 2025. HKLF's September 2026 newsletter says applications for HKLF 2027 will open in the first quarter of 2027; dates and eligibility have not been published yet.",
         "programStart": null
       },
       "procedure": [
@@ -1839,12 +1839,16 @@
           {
             "label": "HKLF — FAQ (accommodation and travel grant)",
             "url": "https://hklaureateforum.org/en/the-forum/faq"
+          },
+          {
+            "label": "HKLF newsletter, September 2026 (Issue 34)",
+            "url": "https://www.hklaureateforum.org/en/newsletter-sep-2026-issue-34"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-25",
+        "lastChecked": "2026-12-04",
         "notes": "Rules from the 2025 edition; 2027 Forum confirmed on the HKLF site, dates not yet published. Event placeholder November 2027."
       }
     },
