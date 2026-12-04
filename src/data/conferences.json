@@ -377,7 +377,7 @@
         "Grant applications are reviewed by the General Assembly's organising committee and the IAU."
       ],
       "nationalities": "All nationalities.",
-      "funding": "A limited number of IAU grants cover the registration fee and other costs (amounts not yet published).",
+      "funding": "IAU grants can cover registration, accommodation, travel and child-care costs (amounts not published). Oversubscription is expected to be high; if you are not selected you are expected to pay the early registration fee.",
       "dates": {
         "cycle": "General Assembly 2027",
         "cycleConfirmed": true,
@@ -387,8 +387,8 @@
         "programStart": "10 August 2027"
       },
       "procedure": [
-        "Register and submit an abstract on the General Assembly website.",
-        "Apply for an IAU grant when the form is published."
+        "Submit all your abstracts first on the General Assembly website (deadline 15 January 2027, 23:59 CET).",
+        "Register (do not choose the online fee; pick bank transfer as payment), then apply for the IAU grant on the official ConfTool platform in English by 15 January 2027, 23:59 CET. Grant results: 30 April 2027."
       ],
       "urls": {
         "info": "https://www.iau.org/Iau/Science/Scientific-Meetings/IAUM2027/IAUGA2027.aspx",
@@ -407,7 +407,7 @@
       "verification": {
         "level": "partial",
         "lastChecked": "2026-12-04",
-        "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grants cover the registration fee and other costs (amounts not published)."
+        "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grant page (iaurome2027.org/iau-grant/, checked 2026-12-04): eligible expenses registration, accommodation, travel, child care; results 30 April 2027; amounts not published."
       },
       "warnings": [],
       "addedOn": "2026-11-19",
