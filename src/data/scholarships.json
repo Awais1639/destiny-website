@@ -981,13 +981,13 @@
   "documents": null,
   "dates": {
    "cycle": "2027/28",
-   "cycleConfirmed": true,
+   "cycleConfirmed": false,
    "opens": null,
-   "deadline": "2027-01-15",
-   "deadlineNote": "15 January 2027 for applicants from non-CIS countries (15 December 2026 for CIS countries), as published by NUST MISIS.",
+   "deadline": null,
+   "deadlineNote": "NUST MISIS now says the updated admission rules for 2027/28 will be published no later than 20 January 2027. Its quota page no longer shows the 15 January 2027 (non-CIS) deadline it gave earlier, so no deadline is confirmed. Applications are handled by Rossotrudnichestvo and Russian embassies — check with the one in your country.",
    "programStart": "September 2027 (after any preparatory year)"
   },
-  "statusOverride": null,
+  "statusOverride": "unconfirmed",
   "procedure": [
    "Register on the official education-in-russia.com platform.",
    "Choose up to six universities/programmes and upload documents.",
@@ -1010,7 +1010,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-12-07",
    "notes": "Dates and coverage from a participating university's official page."
   },
   "warnings": [

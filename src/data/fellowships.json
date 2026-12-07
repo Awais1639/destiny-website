@@ -604,7 +604,7 @@
         "cycleConfirmed": true,
         "opens": "2026-12-07",
         "deadline": null,
-        "deadlineNote": "The next call opens on 7 December 2026 and has no fixed closing date: it closes once the maximum number of applications is received (105 for prospective leaders, 35 for postdocs, according to the programme information as of 11/2026). Register in advance and apply early. Host statements are due by 1 March.",
+        "deadlineNote": "The call opens on 7 December 2026 and has no fixed closing date: it closes once 140 applications are received (105 for prospective leaders, 35 for postdocs). Register in advance and apply early. Your host must upload their statement as soon as possible, by 1 March of the selection year at the latest. Fellowships start in March 2028 (optional German course January–February 2028).",
         "programStart": null
       },
       "procedure": [
@@ -636,13 +636,17 @@
           {
             "label": "Humboldt — information event (call starts 7 December 2026)",
             "url": "https://www.humboldt-foundation.de/en/connect/international-climate-protection-fellowship-information-event-2026-11-17"
+          },
+          {
+            "label": "Humboldt — Information for hosts (ICF)",
+            "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship/information-for-hosts"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-04",
-        "notes": "Opening date (7 December 2026) from the Humboldt information-event page; application caps (105 / 35) from the programme information PDFs as of 11/2026."
+        "lastChecked": "2026-12-07",
+        "notes": "Opening date (7 December 2026) from the Humboldt information-event page; caps (105 / 35, 140 in total), host-statement deadline and March 2028 start from the \"Information for hosts\" page (checked 7 Dec 2026). The main programme page blocks automated reading."
       },
       "warnings": [
         "The call closes as soon as the application cap is reached — there may be very little time after 7 December."
@@ -1643,6 +1647,131 @@
       ],
       "addedOn": "2026-11-23",
       "statusOverride": "varies"
+    },
+    {
+      "slug": "gulbenkian-institute-for-advanced-study-fellowships",
+      "title": "Gulbenkian Institute for Advanced Study (GIAS) Fellowships — Lisbon",
+      "provider": "Calouste Gulbenkian Foundation — Gulbenkian Institute for Advanced Study (GIAS)",
+      "providerType": "foundation",
+      "countries": [
+        "portugal"
+      ],
+      "kinds": [
+        "research",
+        "visiting"
+      ],
+      "audience": [
+        "senior-researchers"
+      ],
+      "summary": "Residencies of three to eight months in Lisbon for international academics (and some emeriti, independent scholars and artists) to work on their own project, with travel, insurance, a monthly stipend and a housing allowance paid.",
+      "location": "Gulbenkian Institute for Advanced Study, Lisbon",
+      "fields": "Most non-laboratory, non-experimental fields, provided the work is not mainly practice- or application-oriented",
+      "eligibility": [
+        "International academics; applications from emeriti, independent scholars and artists are also considered.",
+        "Proposed work in a non-laboratory, non-experimental field that is not primarily practice- or application-oriented.",
+        "Apply individually with a CV, a short description of what you plan to do at GIAS and the names of two referees."
+      ],
+      "nationalities": "International applicants; the official page states no nationality restriction.",
+      "funding": "Travel expenses, travel and health insurance, a monthly stipend and a partial housing allowance. Amounts are set after selection and are not published.",
+      "duration": "Typically 3 to 8 months",
+      "dates": {
+        "cycle": "2028/29",
+        "cycleConfirmed": false,
+        "opens": null,
+        "deadline": null,
+        "deadlineNote": "The 2027/28 call ran from 1 July to 15 October 2026 (15:00 Lisbon time), with offers from late January 2027. The 2028/29 call has not been announced yet.",
+        "programStart": null
+      },
+      "procedure": [
+        "Apply online through the form on the Gulbenkian fellowship page while a call is open.",
+        "Upload a CV and a brief description of the work you propose to do at GIAS, and name two referees.",
+        "Offers are made from late January of the year after the call."
+      ],
+      "urls": {
+        "info": "https://gulbenkian.pt/en/bolsas-lista/fellowships-gulbenkian-institute-for-advanced-study/",
+        "apply": null,
+        "sources": [
+          {
+            "label": "Gulbenkian — GIAS Fellowships (call page)",
+            "url": "https://gulbenkian.pt/en/bolsas-lista/fellowships-gulbenkian-institute-for-advanced-study/"
+          },
+          {
+            "label": "GIAS — 2027/28 applications open (news, 1 July 2026)",
+            "url": "https://gulbenkian.pt/gias/news/2027-28-applications-open/"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-07",
+        "notes": "Coverage, eligibility and 2027/28 call dates from the Gulbenkian call page (updated 26 Aug 2026) and the GIAS news item. Stipend and housing amounts are not published."
+      },
+      "warnings": [
+        "The 2027/28 call has closed; wait for the 2028/29 call (the last two calls opened on 1 July)."
+      ],
+      "addedOn": "2026-12-07",
+      "statusOverride": "unconfirmed"
+    },
+    {
+      "slug": "northwestern-qatar-ias-global-fellows",
+      "title": "#IAS_NUQ Global Fellows — Northwestern University in Qatar",
+      "provider": "Northwestern University in Qatar — Institute for Advanced Study (#IAS_NUQ)",
+      "providerType": "university",
+      "countries": [
+        "qatar"
+      ],
+      "kinds": [
+        "visiting",
+        "research"
+      ],
+      "audience": [
+        "postdocs",
+        "senior-researchers"
+      ],
+      "summary": "A residential visiting fellowship in Doha (one month to one semester) for researchers working on the histories, cultures, societies and media of the Global South, with a free furnished apartment, a return ticket, health insurance and a cost-of-living stipend.",
+      "location": "Northwestern University in Qatar, Education City, Doha",
+      "fields": "Research relevant to the histories, cultures, societies and media of the Global South",
+      "eligibility": [
+        "At least two years of post-PhD academic experience at the time of application.",
+        "An affiliation with a university or research institute, and release from teaching and administrative duties during the fellowship.",
+        "Working language is English; on campus at least four days a week."
+      ],
+      "nationalities": "All nationalities (no restriction stated on the official call).",
+      "funding": "Rent-free furnished apartment, one round-trip ticket to Doha, local health insurance, and a stipend to cover the gap between the cost of living in Doha and your home location (amount not stated). Family travel is not covered.",
+      "duration": "One month to one academic term",
+      "dates": {
+        "cycle": "2027–28",
+        "cycleConfirmed": false,
+        "opens": null,
+        "deadline": null,
+        "deadlineNote": "The 2026–27 call accepted applications from 1 November 2025 to 15 January 2026 (by email), with decisions in early March. A 2027–28 call has not been found on the official site yet.",
+        "programStart": null
+      },
+      "procedure": [
+        "Email one PDF to ias@qatar.northwestern.edu: cover page, research proposal (up to 1,000 words), bibliography, institutional-fit statement (up to 250 words), two-page CV and up to two publications.",
+        "Arrange two letters of support, sent by the same deadline.",
+        "Finalists are contacted in early February; decisions follow in early March."
+      ],
+      "urls": {
+        "info": "https://www.qatar.northwestern.edu/research/ias_nuq/cfa-gf-fellow-26-27.html",
+        "apply": null,
+        "sources": [
+          {
+            "label": "Northwestern University in Qatar — #IAS_NUQ Global Fellows call (2026–27)",
+            "url": "https://www.qatar.northwestern.edu/research/ias_nuq/cfa-gf-fellow-26-27.html"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-07",
+        "notes": "All details from the official 2026–27 call page. The 2027–28 call is not yet published."
+      },
+      "warnings": [
+        "The last call closed on 15 January 2026; check the official page for the 2027–28 call before applying."
+      ],
+      "addedOn": "2026-12-07",
+      "statusOverride": "unconfirmed"
     }
   ]
 }

@@ -1247,7 +1247,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-07",
         "notes": "Eligibility and coverage from the official FAQ (2026 edition). 2027 dates not yet published; event placeholder August 2027."
       }
     },
@@ -1291,7 +1291,7 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "The 2026 call closed on 26 April 2026 (event 28 August – 1 September). Expect the 2027 call around March–April 2027.",
+        "deadlineNote": "The 2026 call closed on 26 April 2026 (Young BSF 28–30 August in Kranjska Gora, fully funded). No 2027 call yet; the main Bled Strategic Forum 2027 is on 30–31 August 2027 in Bled.",
         "programStart": null
       },
       "procedure": [
@@ -1305,12 +1305,16 @@
           {
             "label": "CEP — Young Bled Strategic Forum",
             "url": "https://www.cep.si/category/bsf/young-bsf/"
+          },
+          {
+            "label": "Bled Strategic Forum — BSF 2027 save the date",
+            "url": "https://www.bledstrategicforum.org/"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-07",
         "notes": "Eligibility and coverage from CEP pages (2026 edition). 2027 not yet announced; event placeholder August–September 2027."
       }
     },
@@ -1547,7 +1551,7 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "In 2026 nominations closed on 18 June for an 8–11 October programme. Ask your national academy about the 2027 nomination round.",
+        "deadlineNote": "IAP sends the YPL call for nominations to its member academies every year in May; in 2026 the (extended) deadline was 18 June for an 8–11 October programme. No 2027 call yet — ask your national academy.",
         "programStart": null
       },
       "procedure": [
@@ -1561,12 +1565,16 @@
           {
             "label": "IAP — 2026 Young Physician Leaders call",
             "url": "https://www.interacademies.org/news/call-nominations-opens-2026-young-physician-leaders-programme"
+          },
+          {
+            "label": "IAP — Young Physician Leaders",
+            "url": "https://www.interacademies.org/project/young-physician-leaders-ypl"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-07",
         "notes": "From IAP's 2026 call; event placeholder October 2027."
       }
     },
@@ -1921,6 +1929,149 @@
         "level": "official",
         "lastChecked": "2026-11-27",
         "notes": "Grant terms from the ISUOG 2027 travel-grant page; 16 March 2027 is the abstract deadline on the Congress page — the grant page says the abstract must be submitted by the deadline but gives no separate grant deadline. Abstract submission page not fetched."
+      }
+    },
+    {
+      "warnings": [
+        "You must have a role in the Congress programme (author, chair or discussant) and attend in person in Rome.",
+        "The grant is paid at the Congress; you must pay for travel up front. Applications by email are not accepted."
+      ],
+      "addedOn": "2026-12-07",
+      "statusOverride": null,
+      "slug": "ipsa-world-congress-2027-travel-grants",
+      "title": "IPSA World Congress of Political Science 2027 (Rome) — travel grants",
+      "provider": "International Political Science Association (IPSA)",
+      "providerType": "international",
+      "countries": [
+        "italy"
+      ],
+      "kinds": [
+        "academic"
+      ],
+      "audience": [
+        "phd-students",
+        "postdocs",
+        "senior-researchers"
+      ],
+      "support": "travel-grant",
+      "event": {
+        "start": "2027-07-24",
+        "end": "2027-07-28",
+        "location": "Rome, Italy",
+        "online": false
+      },
+      "summary": "The 29th IPSA World Congress of Political Science (\"Uncertain Democracies\"). IPSA travel grants help political scientists from emerging and developing economies who have a role in the programme to attend in Rome.",
+      "fields": "Political science, public policy, international relations and related social sciences",
+      "eligibility": [
+        "Citizen of an emerging or developing economy on IPSA’s 2027 list, and living, working or studying in one.",
+        "A role in the World Congress programme (e.g. author, chair or discussant) and in-person attendance.",
+        "Documents: proof of citizenship, proof of work or study, a CV and a reference letter."
+      ],
+      "nationalities": "Citizens of economies with GNI per capita (2025) below USD 20,000 — Pakistan is on IPSA’s list of eligible countries 2027.",
+      "funding": "USD 1,000 for recipients from Africa, Asia and Latin America (USD 700 for Europe), paid at the Congress in Rome; plus free World Congress registration and a one-year IPSA membership.",
+      "dates": {
+        "cycle": "IPSA World Congress 2027",
+        "cycleConfirmed": true,
+        "opens": "2026-12-04",
+        "deadline": "2027-02-03",
+        "deadlineNote": "Applications are open from 4 December 2026 to 3 February 2027 (no time stated — do not leave it to the last day). Results from 24 February 2027.",
+        "programStart": "24 July 2027"
+      },
+      "procedure": [
+        "Have a role in the Congress programme (submit or be accepted as author, chair or discussant).",
+        "Log in to your IPSA account and complete the online travel-grant form with the required documents.",
+        "Results are announced from 24 February 2027; the grant is paid at the Congress."
+      ],
+      "urls": {
+        "info": "https://wc2027.ipsa.org/wc/ipsa-travel-grants",
+        "apply": "https://wc2027.ipsa.org/my-congress/travelgrant/gateway",
+        "sources": [
+          {
+            "label": "IPSA WC2027 — Travel grants",
+            "url": "https://wc2027.ipsa.org/wc/ipsa-travel-grants"
+          },
+          {
+            "label": "IPSA WC2027 — List of eligible countries 2027 (PDF)",
+            "url": "https://wc2027.ipsa.org/sites/default/files/page/WC2027/Travel%20Grants/List%20of%20Eligible%20Countries%202027.pdf"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-07",
+        "notes": "Dates, amounts and eligibility from the IPSA WC2027 travel-grant page and the eligible-countries PDF."
+      }
+    },
+    {
+      "warnings": [
+        "You must be an ESHG member for 2027 and submit an abstract that is accepted.",
+        "Only one ESHG conference fellowship per year, and not in two consecutive years."
+      ],
+      "addedOn": "2026-12-07",
+      "statusOverride": null,
+      "slug": "eshg-2027-rotterdam-conference-fellowships",
+      "title": "European Human Genetics Conference 2027 (Rotterdam) — ESHG fellowships",
+      "provider": "European Society of Human Genetics (ESHG)",
+      "providerType": "international",
+      "countries": [
+        "netherlands"
+      ],
+      "kinds": [
+        "academic"
+      ],
+      "audience": [
+        "students",
+        "phd-students",
+        "postdocs"
+      ],
+      "support": "travel-grant",
+      "event": {
+        "start": "2027-06-12",
+        "end": "2027-06-15",
+        "location": "Rotterdam, The Netherlands (hybrid)",
+        "online": true
+      },
+      "summary": "Europe’s main human-genetics conference. ESHG conference fellowships give early-career researchers free registration and a travel contribution, with 40 places reserved for low- and lower-middle-income countries outside Europe.",
+      "fields": "Human and medical genetics, genomics, genetic counselling",
+      "eligibility": [
+        "Early Career Investigator on 4 February 2027: a student, an MD who finished specialisation no more than four years ago, or another investigator whose last degree was no more than four years ago — and not a principal investigator.",
+        "ESHG member for 2027.",
+        "An abstract submitted through the ESHG 2027 abstract system and accepted.",
+        "One fellowship per year, not in two consecutive years, and not combined with an ESHG Mentorship."
+      ],
+      "nationalities": "All; the 40 non-European places are for low- and lower-middle-income economies (World Bank list — Pakistan is on ESHG’s list), 10 per region.",
+      "funding": "Free registration (including lunches) plus a travel contribution: EUR 600 for non-European low/lower-middle-income countries (40 places), EUR 400 for European countries (up to 140), EUR 600 for 10 Fellowships of Excellence (best abstracts) and one EUR 600 national fellowship per country.",
+      "dates": {
+        "cycle": "ESHG 2027",
+        "cycleConfirmed": true,
+        "opens": null,
+        "deadline": "2027-02-04",
+        "deadlineNote": "Apply by 4 February 2027, 23:59 CET, at the \"Fellowships & Awards\" step of the abstract submission (no separate form; upload proof of graduation or current studies). National fellowships are nominated by each national society, which sets its own date.",
+        "programStart": "12 June 2027"
+      },
+      "procedure": [
+        "Make sure your ESHG membership is valid for 2027.",
+        "Submit your abstract online and tick the fellowship boxes at the \"Fellowships & Awards\" step.",
+        "Upload a PDF proving your graduation date or current studies before 4 February 2027, 23:59 CET."
+      ],
+      "urls": {
+        "info": "https://2027.eshg.org/abstracts/fellowship-information/",
+        "apply": null,
+        "sources": [
+          {
+            "label": "ESHG 2027 — Fellowship information",
+            "url": "https://2027.eshg.org/abstracts/fellowship-information/"
+          },
+          {
+            "label": "ESHG 2027 — List of low- and middle-income countries",
+            "url": "https://2027.eshg.org/registration/list-of-low-middle-income-countries/"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-07",
+        "notes": "Fellowship categories, amounts, eligibility and deadline from the ESHG 2027 fellowship page; country list from the ESHG 2027 site."
       }
     }
   ],
