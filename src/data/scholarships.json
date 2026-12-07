@@ -1097,8 +1097,9 @@
   "documents": null,
   "statusOverride": null,
   "warnings": [
-   "The 2027 call is not published yet — do not rely on the 2026 dates.",
-   "Age limits apply."
+   "Apply to USTC or UCAS, not both — applying to both leads to disqualification.",
+   "Age limits apply: master's applicants born on or after 1 January 1997, PhD on or after 1 January 1992.",
+   "Applicants already studying in China at the same level are not eligible."
   ],
   "id": "SCH-015",
   "slug": "cas-anso-scholarship",
@@ -1119,16 +1120,16 @@
    "environment-agriculture"
   ],
   "fundingType": "varies",
-  "summary": "Scholarship for international students to study a master's or PhD at the University of Science and Technology of China (USTC) or the University of Chinese Academy of Sciences (UCAS), including research at CAS institutes. The 2026 call supported 100–200 master's and 300 PhD students, plus up to 40 ANSO-CAS-TWAS/UNESCO PhD places for developing countries.",
+  "summary": "Scholarship for international students to study a master's or PhD at the University of Science and Technology of China (USTC) or the University of Chinese Academy of Sciences (UCAS), including research at CAS institutes. Each year it supports 100–200 master's and 300 PhD students, plus up to 40 ANSO-CAS-TWAS/UNESCO PhD places for developing countries.",
   "eligibleNationalities": "Non-Chinese citizens. A special ANSO-CAS-TWAS/UNESCO PhD track is for applicants from developing countries.",
   "eligibleDisciplines": "Science and technology fields offered by USTC, UCAS and CAS institutes.",
   "coverage": {
-   "tuition": null,
-   "stipend": null,
+   "tuition": "Tuition waiver",
+   "stipend": "Master's: 3,000 CNY per month (up to 36 months). PhD: 6,000 or 7,000 CNY per month (up to 48 months), depending on passing the university's qualification test.",
    "accommodation": null,
-   "travel": null,
-   "insurance": null,
-   "other": "The official call lists the covered items (paid by CAS) in a table; we could not read the amounts, so check the call before applying."
+   "travel": "One international trip from home country to China (allowance or reimbursement); not for applicants already in China.",
+   "insurance": "Health insurance",
+   "other": "Application fee waiver and a one-time visa/residence permit allowance."
   },
   "eligibility": [
    "Not a Chinese citizen",
@@ -1158,8 +1159,12 @@
    "application": null,
    "sources": [
     {
-     "label": "ANSO — CAS-ANSO Scholarship 2026 call (degree program)",
-     "url": "https://www.anso.org.cn/programmes/talent/scholarship/202510/t20251015_786021.html"
+     "label": "ANSO — CAS-ANSO Scholarship 2027 Call for Applications",
+     "url": "https://www.anso.org.cn/programmes/talent/scholarship/202611/t20261117_865081.html"
+    },
+    {
+     "label": "UCAS — CAS-ANSO Scholarship 2027 call to study at UCAS",
+     "url": "https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas"
     },
     {
      "label": "ANSO announcements",
@@ -1168,9 +1173,9 @@
    ]
   },
   "verification": {
-   "level": "partial",
-   "lastChecked": "2026-12-04",
-   "notes": "Eligibility, levels and 2026 dates checked on ANSO's official call. Coverage amounts and the 2027 call not confirmed."
+   "level": "official",
+   "lastChecked": "2026-12-07",
+   "notes": "2027 call (opened 17 Nov 2026, deadline 28 Feb 2027 Beijing time), places, age limits, eligibility and coverage amounts checked on the official ANSO call and UCAS pages. Accommodation is not mentioned in the call."
   }
  },
  {
