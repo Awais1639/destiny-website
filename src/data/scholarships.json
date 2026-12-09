@@ -70,7 +70,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-09",
    "notes": "Funding, eligibility and CSC deadline checked against the CSC's official page."
   },
   "warnings": [
@@ -312,7 +312,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-04",
+   "lastChecked": "2026-12-09",
    "notes": "Coverage and portal verified from the official 2026/27 announcement. The 2027/28 cycle dates are not yet confirmed."
   },
   "warnings": [
@@ -395,7 +395,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-04",
+   "lastChecked": "2026-12-09",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -859,7 +859,7 @@
   },
   "verification": {
    "level": "needs-verification",
-   "lastChecked": "2026-12-04",
+   "lastChecked": "2026-12-09",
    "notes": "HEC deadline (5 January 2027, 4:00 PM PST) and 61 seats (25 bachelor's, 21 master's, 15 PhD) confirmed on the HEC 2027-28 announcement; coverage details not re-verified in this check."
   },
   "warnings": [
@@ -1174,7 +1174,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-09",
    "notes": "2027 call (opened 17 Nov 2026, deadline 28 Feb 2027 Beijing time), places, age limits, eligibility and coverage amounts checked on the official ANSO call and UCAS pages. Accommodation is not mentioned in the call."
   }
  },
@@ -1876,7 +1876,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-02",
+   "lastChecked": "2026-12-09",
    "notes": "Fellowship benefits checked on KAUST's official fees & funding page. Fall 2027 Round 2 dates (28 Sep 2026 – 3 Jan 2027) checked on KAUST's admission timelines page; KAUST says they are tentative."
   }
  },
@@ -2265,7 +2265,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-02",
+   "lastChecked": "2026-12-09",
    "notes": "Waiver percentages, stipend rates and conditions checked on HBKU's official scholarship page. Fall 2027 deadlines not confirmed."
   }
  },
@@ -2863,7 +2863,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-02",
+   "lastChecked": "2026-12-09",
    "notes": "Eligibility, duration and application window from OeAD; monthly amount on grants.at."
   }
  },
@@ -3088,7 +3088,7 @@
  {
   "id": "SCH-041",
   "slug": "commonwealth-shared-scholarships-2027",
-  "title": "Commonwealth Shared Scholarships 2027/28",
+  "title": "Commonwealth Shared Scholarships 2028/29",
   "program": "Commonwealth Scholarships (UK)",
   "provider": "Commonwealth Scholarship Commission in the UK (CSC)",
   "providerType": "government",
@@ -3131,19 +3131,19 @@
    "At least two references"
   ],
   "dates": {
-   "cycle": "2027/28",
-   "cycleConfirmed": true,
+   "cycle": "2028/29",
+   "cycleConfirmed": false,
    "opens": null,
-   "deadline": "2026-12-08",
-   "deadlineNote": "CSC application closes 16:00 GMT on Tuesday 8 December 2026. Universities nominate selected candidates to the CSC in March 2027; check your university's own admission deadline.",
-   "programStart": "September/October 2027"
+   "deadline": null,
+   "deadlineNote": "The 2027/28 deadline was 16:00 GMT on Tuesday 8 December 2026; the 2028/29 call has not been announced.",
+   "programStart": null
   },
-  "statusOverride": null,
+  "statusOverride": "unconfirmed",
   "procedure": [
    "Choose an approved course from the CSC's Commonwealth Shared Scholarships eligible-courses list.",
    "Apply for admission to that master's course at the UK university, following its own rules and deadlines.",
-   "Submit the CSC application on CSC Central before 16:00 GMT on 8 December 2026, with all supporting documents.",
-   "The university nominates selected candidates to the CSC (March 2027); the CSC makes the final award."
+   "Submit the CSC application on CSC Central before the CSC deadline, with all supporting documents.",
+   "The university nominates selected candidates to the CSC; the CSC makes the final award."
   ],
   "urls": {
    "info": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
@@ -3161,8 +3161,8 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-04",
-   "notes": "Deadline, eligibility, eligible countries, funding and portal checked on the CSC's official page."
+   "lastChecked": "2026-12-09",
+   "notes": "2027/28 call (closed 8 December 2026) checked on the CSC's official page; eligibility and funding are from the 2027/28 call. The 2028/29 call has not been announced."
   },
   "warnings": [
    "Only approved courses at participating UK universities are eligible.",

@@ -115,7 +115,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-02",
+        "lastChecked": "2026-12-09",
         "notes": "From the EMBO Postdoctoral Fellowships page and FAQs."
       }
     },
@@ -509,7 +509,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-09",
         "notes": "From EMBL’s EIPOD-LinC application page."
       }
     },
@@ -702,7 +702,7 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "Call 2027 concept notes were accepted 1 September – 1 October 2026; invited full proposals until 15 January 2027. Call 2028 dates are not yet published (Call 2027 opened on 1 September).",
+        "deadlineNote": "Call 2027 opened 1 September 2026. Stage 1 concept notes (and two reference letters) were accepted 1 September – 1 October 2026, so the call is closed to new applicants. Stage 2 full proposals (15 November 2026 – 15 January 2027) are by invitation only, for applicants who received Host PI support. The next call has not been announced.",
         "programStart": null
       },
       "procedure": [
@@ -721,7 +721,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-09",
         "notes": "From KAUST Global Fellowship Program pages."
       }
     },
@@ -1063,7 +1063,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-02",
+        "lastChecked": "2026-12-09",
         "notes": "From NTU’s Presidential Postdoctoral Fellowship page."
       }
     },

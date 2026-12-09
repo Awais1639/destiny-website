@@ -57,7 +57,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-09",
         "notes": "Dates, eligibility and support from the official HLF FAQ."
       },
       "warnings": [],
@@ -406,7 +406,7 @@
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-09",
         "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grant page (iaurome2027.org/iau-grant/, checked 2026-12-04): eligible expenses registration, accommodation, travel, child care; results 30 April 2027; amounts not published."
       },
       "warnings": [],
@@ -826,7 +826,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-09",
         "notes": "Eligibility, deadline and coverage from the official competition page."
       },
       "warnings": [
@@ -1177,7 +1177,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-09",
         "notes": "Call status and IAC 2027 dates from iafastro.org; deadline and coverage from the 2027 ESL Handbook (re-checked 2026-11-27)."
       }
     },
@@ -1687,11 +1687,11 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "For 2026 the grant application ran 11 December 2025 – 25 February 2026. Expect the 2027 round to open around December 2026; 2027 grant dates not yet published (the 2027 site has no travel-grant page yet).",
+        "deadlineNote": "PyCon US 2027 says travel-grant applications open in December 2026 (exact day not yet published) and close on 19 February 2027. For 2026 the grant application ran 11 December 2025 – 25 February 2026.",
         "programStart": null
       },
       "procedure": [
-        "Watch the PyCon US website for the 2027 travel-grant form.",
+        "Watch the PyCon US 2027 website for the travel-grant form (opening in December 2026).",
         "Apply early — awards are made in one round."
       ],
       "urls": {
@@ -1701,6 +1701,10 @@
           {
             "label": "PyCon US 2027 — conference home (dates and venue)",
             "url": "https://us.pycon.org/2027/"
+          },
+          {
+            "label": "PyCon US 2027 — Proposal guidelines (travel-grant timeline)",
+            "url": "https://us.pycon.org/2027/speaking/guidelines/"
           },
           {
             "label": "PyCon US — Travel Grants (2026)",
@@ -1714,8 +1718,8 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-30",
-        "notes": "Rules from the 2026 edition. 2027 dates (12–18 May; main conference 14–16 May) and venue from us.pycon.org/2027; no 2027 travel-grant page yet (checked 2026-11-27)."
+        "lastChecked": "2026-12-09",
+        "notes": "Rules from the 2026 edition. 2027 dates and the travel-grant timeline (opens December 2026, closes 19 February 2027) from us.pycon.org/2027; the 2027 travel-grant form was not yet published (checked 2026-12-09)."
       }
     },
     {
