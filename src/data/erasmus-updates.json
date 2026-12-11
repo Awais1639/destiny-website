@@ -41,16 +41,16 @@
     "verifiedOn": "2026-11-27"
   },
   "imbrsea": {
-    "intake": "Academic year 2027–2028",
+    "intake": "Cohort 2027 (academic year 2027–2028)",
     "opens": "2026-12-01",
-    "deadline": null,
-    "deadlineNote": "Applications for academic year 2027–2028 open on 1 December 2026. The closing date is not stated on the official website.",
+    "deadline": "2027-02-28",
+    "deadlineNote": "The official page states that the call for Cohort 2027 is open from Tuesday 1 December 2026 until Sunday 28 February 2027 (no time zone given). Results are expected in late April 2027.",
     "otherDeadlines": [],
-    "scholarships": "unknown",
-    "scholarshipNote": "The official funding page states: “Unfortunately, we do not have Erasmus Mundus scholarships available for the 2026-2027 academic year.” It does not yet say whether scholarships will be offered for 2027–2028.",
+    "scholarships": "none",
+    "scholarshipNote": "The official How to apply page states: “Unfortunately, we currently do not have Erasmus Mundus scholarships available.” Full tuition-fee waivers are also not available.",
     "applyUrl": null,
-    "sourceUrl": "https://www.imbrsea.eu/applications",
-    "verifiedOn": "2026-11-27"
+    "sourceUrl": "https://www.imbrsea.eu/how-apply",
+    "verifiedOn": "2026-12-11"
   },
   "bdma": {
     "intake": null,

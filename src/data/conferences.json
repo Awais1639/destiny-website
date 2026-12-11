@@ -199,7 +199,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-19",
+        "lastChecked": "2026-12-11",
         "notes": "Dates, eligibility and deadline from the IAS HIV Science Geneva 2027 FAQs."
       },
       "warnings": [],
@@ -1687,7 +1687,7 @@
         "cycleConfirmed": false,
         "opens": null,
         "deadline": null,
-        "deadlineNote": "PyCon US 2027 says travel-grant applications open in December 2026 (exact day not yet published) and close on 19 February 2027. For 2026 the grant application ran 11 December 2025 – 25 February 2026.",
+        "deadlineNote": "PyCon US 2027 says travel-grant applications open in December 2026 (exact day not yet published) and close on 19 February 2027 at 23:59:59 US Eastern time. Grants are awarded on 26 February 2027 in a single round; the deadline to accept is 11 March 2027.",
         "programStart": null
       },
       "procedure": [
@@ -1695,7 +1695,7 @@
         "Apply early — awards are made in one round."
       ],
       "urls": {
-        "info": "https://us.pycon.org/2026/attend/travel-grants/",
+        "info": "https://us.pycon.org/2027/attend/travel-grants/",
         "apply": null,
         "sources": [
           {
@@ -1707,8 +1707,8 @@
             "url": "https://us.pycon.org/2027/speaking/guidelines/"
           },
           {
-            "label": "PyCon US — Travel Grants (2026)",
-            "url": "https://us.pycon.org/2026/attend/travel-grants/"
+            "label": "PyCon US 2027 — Travel Grants (timeline)",
+            "url": "https://us.pycon.org/2027/attend/travel-grants/"
           },
           {
             "label": "PyCon US — Travel Grants FAQ (2026)",
@@ -1718,7 +1718,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-11",
         "notes": "Rules from the 2026 edition. 2027 dates and the travel-grant timeline (opens December 2026, closes 19 February 2027) from us.pycon.org/2027; the 2027 travel-grant form was not yet published (checked 2026-12-09)."
       }
     },
