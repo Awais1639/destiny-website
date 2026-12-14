@@ -57,7 +57,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "notes": "Dates, eligibility and support from the official HLF FAQ."
       },
       "warnings": [],
@@ -406,7 +406,7 @@
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grant page (iaurome2027.org/iau-grant/, checked 2026-12-04): eligible expenses registration, accommodation, travel, child care; results 30 April 2027; amounts not published."
       },
       "warnings": [],
@@ -683,7 +683,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-27",
+        "lastChecked": "2026-12-14",
         "notes": "Benefits and rules from the Falling Walls Lab FAQ; the 2026 season is closed."
       },
       "warnings": [
@@ -826,7 +826,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "notes": "Eligibility, deadline and coverage from the official competition page."
       },
       "warnings": [
@@ -841,7 +841,7 @@
       "provider": "Internet Corporation for Assigned Names and Numbers (ICANN)",
       "providerType": "international",
       "countries": [
-        "canada"
+        "australia"
       ],
       "kinds": [
         "academic"
@@ -853,28 +853,28 @@
       ],
       "support": "full",
       "event": {
-        "start": "2027-06-14",
-        "end": "2027-06-17",
-        "location": "ICANN89 Policy Forum, Vancouver, Canada",
+        "start": "2027-10-30",
+        "end": "2027-11-04",
+        "location": "ICANN90 Annual General Meeting, Adelaide, Australia",
         "online": false
       },
-      "summary": "Travel support, a mentor and training to attend ICANN's global Internet-governance meetings, which rotate around the world (ICANN88 Lisbon, ICANN89 Vancouver).",
+      "summary": "Travel support, a mentor and training to attend ICANN’s global Internet-governance meetings, which rotate around the world (next round for first-time applicants: ICANN90 Adelaide).",
       "fields": "Internet governance, domain names, Internet security, policy and law",
       "eligibility": [
         "At least 21 years old; all regions and sectors welcome.",
         "Complete the required ICANN Learn courses.",
-        "This round (ICANN89 Policy Forum) is open ONLY to past Fellowship alumni — first-time applicants must apply for a Community Forum or Annual General Meeting round.",
+        "First-time applicants can apply for Community Forum and Annual General Meeting rounds such as ICANN90; Policy Forum rounds are for Fellowship alumni only.",
         "No more than two previous fellowships."
       ],
       "nationalities": "All nationalities.",
       "funding": "Travel assistance to attend the meeting, plus mentoring and training. The official page does not list amounts.",
       "dates": {
-        "cycle": "ICANN89 round",
+        "cycle": "ICANN90 round",
         "cycleConfirmed": true,
-        "opens": "2026-11-05",
-        "deadline": "2026-12-05",
-        "deadlineNote": "ICANN89 applications close 5 December 2026, 23:59 UTC (alumni only); selected fellows announced 16 February 2027. First-time applicants: the ICANN90 Annual General Meeting round (Adelaide, Australia, 30 October – 4 November 2027) opens 22 March 2027 and closes 22 April 2027, 23:59 UTC.",
-        "programStart": "14 June 2027"
+        "opens": "2027-03-22",
+        "deadline": "2027-04-22",
+        "deadlineNote": "The ICANN90 Annual General Meeting round (Adelaide, Australia, 30 October – 4 November 2027) opens 22 March 2027, 23:59 UTC and closes 22 April 2027, 23:59 UTC; selected fellows are announced 28 June 2027. The ICANN89 round (alumni only) closed on 5 December 2026.",
+        "programStart": "30 October 2027"
       },
       "procedure": [
         "Create an ICANN account and complete the required ICANN Learn course(s).",
@@ -890,18 +890,18 @@
             "url": "https://www.icann.org/en/fellowships"
           },
           {
-            "label": "ICANN — ICANN89 Fellowship round now open",
-            "url": "https://www.icann.org/en/announcements/details/icann89-fellowship-application-round-now-open-05-11-2026-en"
+            "label": "ICANN — Fellowship Program (application rounds table)",
+            "url": "https://www.icann.org/fellowshipprogram"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-14",
         "notes": "Eligibility, dates and the alumni-only rule for Policy Forum rounds from the ICANN Fellowship page."
       },
       "warnings": [
-        "The current round (ICANN89) is for past fellows only — first-timers should wait for the next eligible round."
+        "Applications for ICANN90 open only on 22 March 2027 — the form is not available before then."
       ],
       "addedOn": "2026-11-19",
       "statusOverride": null
@@ -1105,7 +1105,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-11-25",
+        "lastChecked": "2026-12-14",
         "notes": "Dates and abstract deadline from febs.org; bursary terms are from the 2026 edition."
       }
     },
@@ -1177,7 +1177,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-09",
+        "lastChecked": "2026-12-14",
         "notes": "Call status and IAC 2027 dates from iafastro.org; deadline and coverage from the 2027 ESL Handbook (re-checked 2026-11-27)."
       }
     },
@@ -1247,7 +1247,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-14",
         "notes": "Eligibility and coverage from the official FAQ (2026 edition). 2027 dates not yet published; event placeholder August 2027."
       }
     },
@@ -1314,7 +1314,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-14",
         "notes": "Eligibility and coverage from CEP pages (2026 edition). 2027 not yet announced; event placeholder August–September 2027."
       }
     },
@@ -1718,7 +1718,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-11",
+        "lastChecked": "2026-12-14",
         "notes": "Rules from the 2026 edition. 2027 dates and the travel-grant timeline (opens December 2026, closes 19 February 2027) from us.pycon.org/2027; the 2027 travel-grant form was not yet published (checked 2026-12-09)."
       }
     },
@@ -2076,6 +2076,77 @@
         "level": "official",
         "lastChecked": "2026-12-07",
         "notes": "Fellowship categories, amounts, eligibility and deadline from the ESHG 2027 fellowship page; country list from the ESHG 2027 site."
+      }
+    },
+    {
+      "warnings": [
+        "You must have been an EACR member for at least 30 days before the deadline — new members must pay by 15 January 2027.",
+        "An abstract must be submitted before you can open the travel-grant form; do not pay the registration fee before applying.",
+        "EACR cannot guarantee to cover the full amount requested."
+      ],
+      "addedOn": "2026-12-14",
+      "statusOverride": null,
+      "slug": "eacr-overcoming-therapy-resistance-2027-travel-grants",
+      "title": "EACR Overcoming Therapy Resistance 2027 (Lyon) — travel grants",
+      "provider": "European Association for Cancer Research (EACR)",
+      "providerType": "international",
+      "countries": [
+        "france"
+      ],
+      "kinds": [
+        "academic"
+      ],
+      "audience": [
+        "students",
+        "phd-students",
+        "postdocs",
+        "senior-researchers"
+      ],
+      "support": "travel-grant",
+      "event": {
+        "start": "2027-04-20",
+        "end": "2027-04-22",
+        "location": "Lyon, France",
+        "online": false
+      },
+      "summary": "EACR scientific conference on cancer therapy resistance. Travel grants, supported by Worldwide Cancer Research, give free registration plus money towards travel and accommodation to early-career members and to members based in low- and middle-income countries.",
+      "fields": "Cancer research, oncology, drug resistance",
+      "eligibility": [
+        "EACR member for at least 30 days before the travel-grant deadline.",
+        "Either a student or early-career member with less than four years’ postdoctoral experience (from the PhD graduation date, allowing for career breaks), or a member based in a low- or middle-income economy (World Bank list).",
+        "An abstract submitted to the conference before 15 February 2027, 23:59 CET.",
+        "A letter of support from your supervisor."
+      ],
+      "nationalities": "All; members based in low- or middle-income economies (World Bank classification) qualify at any career stage.",
+      "funding": "Free registration plus funds towards travel and accommodation. No fixed amount or maximum; EACR cannot guarantee to cover the full amount requested.",
+      "dates": {
+        "cycle": "2027 conference",
+        "cycleConfirmed": true,
+        "opens": null,
+        "deadline": "2027-02-15",
+        "deadlineNote": "Apply by 15 February 2027, 23:59 CET, through the EACR travel-grant portal (abstract first). New EACR members must have paid by 15 January 2027. Results by 3 March 2027; registration and payment by 22 March 2027.",
+        "programStart": "20 April 2027"
+      },
+      "procedure": [
+        "Join EACR (payment received by 15 January 2027 at the latest) or check your membership is active.",
+        "Submit your abstract for the conference before 15 February 2027, 23:59 CET.",
+        "Log in to your EACR account, complete the travel-grant form, upload your supervisor’s letter of support and click “Save and submit” before the deadline.",
+        "Do not pay the conference registration until you know the result (by 3 March 2027)."
+      ],
+      "urls": {
+        "info": "https://eacr.org/conference/overcoming-therapy-resistance-2027/travel-grants",
+        "apply": "https://www.eacr.org/awards/overcomingtherapyresistance2027",
+        "sources": [
+          {
+            "label": "EACR — Overcoming Therapy Resistance 2027: Travel Grants",
+            "url": "https://eacr.org/conference/overcoming-therapy-resistance-2027/travel-grants"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-14",
+        "notes": "Event dates, grant coverage, eligibility, membership cut-off and deadline from the EACR travel-grants page for this conference."
       }
     }
   ],

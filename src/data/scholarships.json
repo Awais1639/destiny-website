@@ -70,7 +70,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-09",
+   "lastChecked": "2026-12-14",
    "notes": "Funding, eligibility and CSC deadline checked against the CSC's official page."
   },
   "warnings": [
@@ -232,7 +232,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-25",
+   "lastChecked": "2026-12-14",
    "notes": "Allowances, age limits and example dates checked against a participating university's official page. Each institution publishes its own process."
   },
   "warnings": [
@@ -267,10 +267,10 @@
   "eligibleDisciplines": "Programmes offered under the scheme by participating Hungarian universities.",
   "coverage": {
    "tuition": "Tuition-free education",
-   "stipend": "Monthly stipend (amount set in the annual Call for Applications)",
-   "accommodation": "Contribution towards accommodation costs",
+   "stipend": "Monthly stipend of HUF 43,700 (about EUR 120), 12 months a year, for bachelor’s, master’s, one-tier master’s and non-degree students (2027/28 call); the doctoral amount is set in the separate doctoral call",
+   "accommodation": "Free dormitory place (depending on institutional capacity) or a contribution of HUF 40,000/month (about EUR 110)",
    "travel": null,
-   "insurance": "Medical insurance",
+   "insurance": "Health care under Hungarian legislation plus supplementary medical insurance up to HUF 65,000 (about EUR 178) a year",
    "other": "Student ID"
   },
   "eligibility": [
@@ -283,13 +283,13 @@
   "documents": null,
   "dates": {
    "cycle": "2027/28",
-   "cycleConfirmed": false,
+   "cycleConfirmed": true,
    "opens": null,
-   "deadline": null,
-   "deadlineNote": "The 2026/27 deadline was 15 January 2026 (2 p.m. CET). On 26 November 2026 Stipendium Hungaricum announced that applications for 2027/28 will open soon; the opening date and deadline have not been published yet.",
+   "deadline": "2027-01-15",
+   "deadlineNote": "The official 2027/28 Call for Applications (bachelor’s, master’s, one-tier master’s, non-degree and postgraduate specialist programmes) says applications must be submitted in the online system by 15 January 2027, 2 p.m.. Doctoral applicants follow a separate doctoral-level call. Applicants must also be nominated by their Sending Partner (for Pakistan, through HEC). The call does not state the date the online system opens — check the application portal.",
    "programStart": "September (annually)"
   },
-  "statusOverride": "unconfirmed",
+  "statusOverride": null,
   "procedure": [
    "Read the Call for Applications and Application Guide for your level.",
    "Check your country's Sending Partner and its nomination rules.",
@@ -300,6 +300,10 @@
    "info": "https://stipendiumhungaricum.hu/",
    "application": "https://apply.stipendiumhungaricum.hu/",
    "sources": [
+    {
+     "label": "Stipendium Hungaricum — Call for Applications 2027/28 (bachelor’s, master’s, one-tier master’s, non-degree)",
+     "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+    },
     {
      "label": "Stipendium Hungaricum — 2026/27 application announcement",
      "url": "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/"
@@ -312,8 +316,8 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-11",
-   "notes": "Coverage and portal verified from the official 2026/27 announcement. The 2027/28 cycle dates are not yet confirmed."
+   "lastChecked": "2026-12-14",
+   "notes": "Deadline, stipend, accommodation and insurance from the official 2027/28 Call for Applications PDF (December 2026); portal from the official site. Opening date of the online system not stated."
   },
   "warnings": [
    "Do not rely on the previous year's deadline — wait for the 2027/28 call.",
@@ -395,7 +399,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-11",
+   "lastChecked": "2026-12-14",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -547,7 +551,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-04",
+   "lastChecked": "2026-12-14",
    "notes": "Pakistan application dates verified on the embassy page. Benefit amounts are not reproduced here — read the official guidelines."
   },
   "warnings": [
@@ -621,7 +625,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-12-14",
    "notes": "Coverage, eligibility and deadline from USEFP's official announcement for the 2027 programme."
   },
   "warnings": [
@@ -859,7 +863,7 @@
   },
   "verification": {
    "level": "needs-verification",
-   "lastChecked": "2026-12-09",
+   "lastChecked": "2026-12-14",
    "notes": "HEC deadline (5 January 2027, 4:00 PM PST) and 61 seats (25 bachelor's, 21 master's, 15 PhD) confirmed on the HEC 2027-28 announcement; coverage details not re-verified in this check."
   },
   "warnings": [
@@ -1174,7 +1178,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-09",
+   "lastChecked": "2026-12-14",
    "notes": "2027 call (opened 17 Nov 2026, deadline 28 Feb 2027 Beijing time), places, age limits, eligibility and coverage amounts checked on the official ANSO call and UCAS pages. Accommodation is not mentioned in the call."
   }
  },
@@ -1336,7 +1340,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-11-17",
+   "lastChecked": "2026-12-14",
    "notes": "Stipend, age limit, opening date and procedure checked on SERI's official page. Pakistan's deadline not yet confirmed."
   }
  },
@@ -2344,7 +2348,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-11-23",
+   "lastChecked": "2026-12-14",
    "notes": "Call dates, countries and stipend amounts from the MŠMT page and 2026 Guidelines."
   }
  },
@@ -2863,7 +2867,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-09",
+   "lastChecked": "2026-12-14",
    "notes": "Eligibility, duration and application window from OeAD; monthly amount on grants.at."
   }
  },
