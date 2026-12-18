@@ -28,17 +28,19 @@
     "verifiedOn": "2026-12-09"
   },
   "emai": {
-    "intake": "Next application round",
-    "opens": null,
-    "opensText": "November 2026 (exact date not yet published)",
-    "deadline": null,
-    "deadlineNote": "Deadline not yet published on the official website.",
-    "otherDeadlines": [],
+    "intake": "Cohort 2027–2029 (fifth cohort)",
+    "opens": "2026-11-25",
+    "deadline": "2027-02-02",
+    "deadlineNote": "23:59 CET. First application period (25 November 2026 – 2 February 2027) for tuition-fee-waiver candidates. The page does not say which period Erasmus Mundus scholarship applicants must use — apply in this first period to be safe. Results are sent on a rolling basis.",
+    "otherDeadlines": [
+      { "label": "Worldwide self-funded candidates (3 February – 5 June 2027, 23:59 CEST)", "date": "2027-06-05" },
+      { "label": "EU self-funded candidates only (6 June – 6 July 2027, 23:59 CEST)", "date": "2027-07-06" }
+    ],
     "scholarships": "unknown",
     "scholarshipNote": null,
     "applyUrl": null,
-    "sourceUrl": "https://www.upf.edu/web/emai",
-    "verifiedOn": "2026-11-27"
+    "sourceUrl": "https://www.upf.edu/web/emai/access-admission",
+    "verifiedOn": "2026-12-18"
   },
   "imbrsea": {
     "intake": "Cohort 2027 (academic year 2027–2028)",
