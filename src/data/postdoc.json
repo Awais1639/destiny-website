@@ -115,7 +115,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "From the EMBO Postdoctoral Fellowships page and FAQs."
       }
     },
@@ -509,7 +509,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "From EMBL’s EIPOD-LinC application page."
       }
     },
@@ -1063,7 +1063,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "notes": "From NTU’s Presidential Postdoctoral Fellowship page."
       }
     },
@@ -1231,6 +1231,120 @@
         "level": "official",
         "lastChecked": "2026-11-25",
         "notes": "From the FWO junior postdoctoral fellowship page."
+      }
+    },
+    {
+      "statusOverride": null,
+      "warnings": [
+        "Energy and power systems only.",
+        "Applications with missing documents may not be considered."
+      ],
+      "addedOn": "2026-12-21",
+      "slug": "sp-group-ntu-presidential-postdoctoral-fellowship",
+      "title": "SP Group–NTU Presidential Postdoctoral Fellowship",
+      "provider": "Nanyang Technological University (NTU), supported by SP Group",
+      "providerType": "university",
+      "countries": [
+        "singapore"
+      ],
+      "kinds": [
+        "fellowship"
+      ],
+      "summary": "A two-year postdoctoral fellowship at NTU Singapore in energy and power systems, supported by SP Group, Singapore’s national grid operator.",
+      "location": "NTU Singapore",
+      "fields": "Energy and power systems",
+      "eligibility": [
+        "PhD (or equivalent) obtained within 5 years at the point of application.",
+        "Able to take up the position no later than 30 June 2027.",
+        "A 2-page research proposal and two referees (one must be your PhD supervisor)."
+      ],
+      "nationalities": "Not restricted on the official page.",
+      "funding": "Salary of SGD 80,000 a year for two years, a research grant of up to SGD 100,000 a year, a housing grant of SGD 18,000 a year (with eligibility for subsidised apartment accommodation, subject to availability) and a relocation allowance of up to SGD 4,000.",
+      "duration": "2 years",
+      "dates": {
+        "cycle": "2027 call",
+        "cycleConfirmed": true,
+        "opens": null,
+        "deadline": "2027-01-31",
+        "deadlineNote": "Submission deadline 31 January 2027, 23:59 Singapore time (UTC+8). The page does not state an opening date.",
+        "programStart": null
+      },
+      "procedure": [
+        "Prepare a cover letter, CV with publication list, PhD certificate in English, a 2-page research proposal and your top 3 publications.",
+        "Arrange two referees, one of them your PhD supervisor.",
+        "Apply through the NTU online application portal."
+      ],
+      "urls": {
+        "info": "https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)",
+        "apply": "https://apps.ntu.edu.sg/TRACS_ui/welcomepage?pgm=NPPF",
+        "sources": [
+          {
+            "label": "NTU — Presidential Postdoctoral Fellowship (SP Group–NTU PPF 2027 call)",
+            "url": "https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-(ppf)"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-21",
+        "notes": "Field, eligibility, funding, deadline and portal from NTU’s Presidential Postdoctoral Fellowship page."
+      }
+    },
+    {
+      "statusOverride": null,
+      "warnings": [
+        "Applications with missing documents are rejected.",
+        "Salary amount is not published on the official page."
+      ],
+      "addedOn": "2026-12-21",
+      "slug": "ntu-lee-kuan-yew-postdoctoral-fellowship",
+      "title": "Lee Kuan Yew Postdoctoral Fellowship (NTU)",
+      "provider": "Nanyang Technological University (NTU)",
+      "providerType": "university",
+      "countries": [
+        "singapore"
+      ],
+      "kinds": [
+        "fellowship"
+      ],
+      "summary": "A three-year postdoctoral fellowship at NTU Singapore in engineering, science and medicine, established in 1991 under the Lee Kuan Yew Endowment Fund.",
+      "location": "NTU Singapore",
+      "fields": "Engineering, science and medicine",
+      "eligibility": [
+        "Recent PhD graduates, or with at most one postdoctoral training from a reputable university.",
+        "Excellent academic record and research potential.",
+        "Three international referee reports and a research proposal (NTU template)."
+      ],
+      "nationalities": "Not restricted on the official page.",
+      "funding": "Three-year fellowship with remuneration described by NTU as “attractive” (amount not stated) and a research grant of up to SGD 180,000 for consumables and research expenditure.",
+      "duration": "3 years",
+      "dates": {
+        "cycle": "2027 call",
+        "cycleConfirmed": true,
+        "opens": "2026-11-25",
+        "deadline": "2027-02-10",
+        "deadlineNote": "Application window 25 November 2026 to 10 February 2027 (no closing time stated — assume Singapore time and apply early).",
+        "programStart": null
+      },
+      "procedure": [
+        "Check NTU’s list of research areas for the 2027 call.",
+        "Prepare your research proposal on the NTU template and arrange three international referee reports.",
+        "Apply through the NTU online application portal."
+      ],
+      "urls": {
+        "info": "https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-(lkypdf)",
+        "apply": "https://apps.ntu.edu.sg/TRACS_ui/welcomepage?pgm=LPDF",
+        "sources": [
+          {
+            "label": "NTU — Lee Kuan Yew Postdoctoral Fellowship (LKYPDF)",
+            "url": "https://www.ntu.edu.sg/research/research-careers/lee-kuan-yew-postdoctoral-fellowship-(lkypdf)"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-21",
+        "notes": "Eligibility, duration, research grant, application window and portal from NTU’s LKYPDF page. Salary not stated."
       }
     }
   ],

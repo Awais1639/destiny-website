@@ -52,12 +52,16 @@
           {
             "label": "Heidelberg Laureate Forum — FAQ for young researchers",
             "url": "https://www.heidelberg-laureate-forum.org/faq"
+          },
+          {
+            "label": "HLF — Young researchers FAQ",
+            "url": "https://www.heidelberg-laureate-forum.org/young-researchers/faq/"
           }
         ]
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "Dates, eligibility and support from the official HLF FAQ."
       },
       "warnings": [],
@@ -199,7 +203,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-21",
         "notes": "Dates, eligibility and deadline from the IAS HIV Science Geneva 2027 FAQs."
       },
       "warnings": [],
@@ -401,12 +405,16 @@
           {
             "label": "IAU — Rules and guidelines for scientific meetings (travel grants)",
             "url": "https://www.iau.org/science/meetings/rules"
+          },
+          {
+            "label": "IAU — Registrations and abstract submissions open for GA 2027 (21 Sep 2026)",
+            "url": "https://www.iau.org/IAU/Iau/News/Ann2026/GA2027-registration-open.aspx"
           }
         ]
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "Dates, venue and grant deadline from the IAU announcement of 21 September 2026; grant page (iaurome2027.org/iau-grant/, checked 2026-12-04): eligible expenses registration, accommodation, travel, child care; results 30 April 2027; amounts not published."
       },
       "warnings": [],
@@ -545,7 +553,7 @@
       },
       "verification": {
         "level": "partial",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-12-21",
         "notes": "Application routes from the Lindau website; meeting dates from an Academic Partner (Austrian Academy of Sciences)."
       },
       "warnings": [],
@@ -826,7 +834,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "Eligibility, deadline and coverage from the official competition page."
       },
       "warnings": [
@@ -1177,7 +1185,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
+        "lastChecked": "2026-12-21",
         "notes": "Call status and IAC 2027 dates from iafastro.org; deadline and coverage from the 2027 ESL Handbook (re-checked 2026-11-27)."
       }
     },
@@ -1186,7 +1194,7 @@
         "Travel to Austria is not covered by the standard scholarship."
       ],
       "addedOn": "2026-11-20",
-      "statusOverride": "unconfirmed",
+      "statusOverride": null,
       "slug": "european-forum-alpbach-scholarships",
       "title": "European Forum Alpbach — Scholarship Programme",
       "provider": "European Forum Alpbach",
@@ -1221,10 +1229,10 @@
       "funding": "Covers the participation fee for the whole Forum and accommodation in Alpbach. Travel, daily expenses and insurance are NOT covered; a limited 'advanced scholarship' lump sum may be available.",
       "dates": {
         "cycle": "EFA 2027",
-        "cycleConfirmed": false,
-        "opens": null,
-        "deadline": null,
-        "deadlineNote": "EFA says applications for the 2027 scholarship programme will open in March 2027 (closing date not yet published). The Forum runs 23 August – 3 September 2027. Free to apply.",
+        "cycleConfirmed": true,
+        "opens": "2027-03-01",
+        "deadline": "2027-03-31",
+        "deadlineNote": "EFA’s scholarship page states: “Applications will open from 1-31 March 2027!” No closing time or time zone is given — apply well before 31 March. The Forum runs 23 August – 3 September 2027. Free to apply.",
         "programStart": null
       },
       "procedure": [
@@ -1247,8 +1255,8 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-14",
-        "notes": "Eligibility and coverage from the official FAQ (2026 edition). 2027 dates not yet published; event placeholder August 2027."
+        "lastChecked": "2026-12-21",
+        "notes": "Eligibility and coverage from the official FAQ (2026 edition, not yet updated for 2027). 2027 application window (1–31 March 2027) from the official scholarship programme page (checked 2026-12-21)."
       }
     },
     {

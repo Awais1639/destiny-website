@@ -232,7 +232,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "Allowances, age limits and example dates checked against a participating university's official page. Each institution publishes its own process."
   },
   "warnings": [
@@ -286,7 +286,7 @@
    "cycleConfirmed": true,
    "opens": null,
    "deadline": "2027-01-15",
-   "deadlineNote": "The official 2027/28 Call for Applications (bachelor’s, master’s, one-tier master’s, non-degree and postgraduate specialist programmes) says applications must be submitted in the online system by 15 January 2027, 2 p.m.. Doctoral applicants follow a separate doctoral-level call. Applicants must also be nominated by their Sending Partner (for Pakistan, through HEC). The call does not state the date the online system opens — check the application portal.",
+   "deadlineNote": "The official 2027/28 calls (bachelor’s, master’s, one-tier master’s, non-degree and postgraduate specialist programmes, and the separate doctoral call) say applications must be submitted in the online system by 15 January 2027, 2 p.m. Central European Time — the same deadline for doctoral applicants. Applicants must also be nominated by their Sending Partner (for Pakistan, through HEC). Stipendium Hungaricum announced on 14 December 2026 that applications are open; the calls do not state an exact opening date.",
    "programStart": "September (annually)"
   },
   "statusOverride": null,
@@ -311,12 +311,16 @@
     {
      "label": "Stipendium Hungaricum — 2027/28 applications opening soon (26 Nov 2026)",
      "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/"
+    },
+    {
+     "label": "Stipendium Hungaricum — Apply for the 2027/28 programme (14 Dec 2026)",
+     "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ]
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "Deadline, stipend, accommodation and insurance from the official 2027/28 Call for Applications PDF (December 2026); portal from the official site. Opening date of the online system not stated."
   },
   "warnings": [
@@ -399,7 +403,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-21",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -551,7 +555,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "Pakistan application dates verified on the embassy page. Benefit amounts are not reproduced here — read the official guidelines."
   },
   "warnings": [
@@ -625,7 +629,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "Coverage, eligibility and deadline from USEFP's official announcement for the 2027 programme."
   },
   "warnings": [
@@ -1178,7 +1182,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "2027 call (opened 17 Nov 2026, deadline 28 Feb 2027 Beijing time), places, age limits, eligibility and coverage amounts checked on the official ANSO call and UCAS pages. Accommodation is not mentioned in the call."
   }
  },
@@ -2844,7 +2848,7 @@
    "cycleConfirmed": true,
    "opens": null,
    "deadline": "2027-02-01",
-   "deadlineNote": "2027/28 grants: application deadline 1 February 2027 (OeAD). OeAD says online application is available from October until 1 February.",
+   "deadlineNote": "2027/28 grants: application deadline 1 February 2027, 23:59 CET (OeAD FAQ for the Ernst Mach Grant – Fachhochschule). OeAD says online application is available from October until 1 February; results are expected in July 2027.",
    "programStart": "Following academic year"
   },
   "procedure": [
@@ -2862,12 +2866,16 @@
     {
      "label": "OeAD — Overview of grants and scholarships",
      "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships"
+    },
+    {
+     "label": "OeAD — FAQ Ernst Mach Grant Fachhochschule (2027/28)",
+     "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-fachhochschule"
     }
    ]
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-21",
    "notes": "Eligibility, duration and application window from OeAD; monthly amount on grants.at."
   }
  },
