@@ -1731,7 +1731,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-23",
         "notes": "2027 travel-grant dates from us.pycon.org/2027/attend/travel-grants/ (\"PyCon US 2027 Travel Grant applications are open!\"; opened 15 Dec 2026, close 19 Feb 2027 23:59:59 US Eastern) and the PyCon blog post of 15 Dec 2026. Coverage amounts for 2027 are not stated; the funding line describes 2026. Checked 2026-12-18."
       }
     },

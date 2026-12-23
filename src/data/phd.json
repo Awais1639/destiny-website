@@ -178,7 +178,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-23",
     "notes": "From the “la Caixa” Foundation call page and the Incoming 2027 rules for participation."
    }
   },
@@ -924,7 +924,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-18",
+    "lastChecked": "2026-12-23",
     "notes": "From KAIST’s international graduate admission timeline and scholarship pages."
    },
    "warnings": [],
@@ -1441,7 +1441,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-23",
     "notes": "From Politecnico di Milano’s PhD calls and open positions page."
    }
   },
@@ -1839,7 +1839,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-18",
+    "lastChecked": "2026-12-23",
     "notes": "From KAUST’s admission timelines page (2026–2027)."
    }
   },
@@ -2183,11 +2183,11 @@
    }
   },
   {
-   "statusOverride": "unconfirmed",
+   "statusOverride": null,
    "warnings": [],
    "addedOn": "2026-11-18",
    "slug": "university-of-galway-hardiman-phd-scholarships",
-   "title": "University of Galway Hardiman PhD Scholarships",
+   "title": "University of Galway Government of Ireland Scholarships (PhD) — formerly Hardiman",
    "provider": "University of Galway",
    "providerType": "university",
    "countries": [
@@ -2200,41 +2200,53 @@
     "bachelor",
     "master"
    ],
-   "summary": "Fully funded four-year structured PhD scholarships at the University of Galway with a €25,000 stipend and tuition fees covered.",
+   "summary": "Fully funded four-year PhD scholarships at the University of Galway (Research Ireland Empower programme, which now includes the Hardiman awards): €25,000 a year stipend, full fee waiver and up to €5,000 a year for research costs.",
    "location": "University of Galway, Ireland",
    "fields": "All fields (structured PhD programmes)",
    "eligibility": [
-    "Starting a full-time structured PhD (current PhD students and part-time applicants are not eligible)."
+    "Applicants of all nationalities are eligible (fee waiver at EU or non-EU level).",
+    "A 1.1 or 2.1 honours degree, or a master’s (or equivalent).",
+    "You need an eligible primary supervisor at the University of Galway, who submits the application.",
+    "Current PhD students and existing PhD holders are not eligible; the PhD must start on 1 September 2027."
    ],
-   "nationalities": "Not restricted on the scholarship page.",
-   "funding": "€25,000 a year stipend and tuition fees covered (student levy, consumables and travel not included).",
+   "nationalities": "All nationalities.",
+   "funding": "€25,000 a year stipend, full tuition fee waiver (EU or non-EU level) and up to €5,000 a year for eligible direct research costs, for up to four years (student levy not covered). Number of awards not stated.",
    "duration": "4 years",
    "dates": {
     "cycle": "September 2027 intake",
-    "cycleConfirmed": false,
-    "opens": null,
-    "deadline": null,
-    "deadlineNote": "Applications normally reopen in early December for the following September; the 2026 deadline was 6 February 2026.",
-    "programStart": null
+    "cycleConfirmed": true,
+    "opens": "2026-12-02",
+    "deadline": "2027-02-05",
+    "deadlineNote": "Applications opened 2 December 2026. Expression of interest to your proposed supervisor by 8 January 2027 (17:00 Irish time); forms to the supervisor by 2 February 2027 (17:00); the supervisor submits to CRIS by 5 February 2027, 17:00 Irish time. Interviews 13–21 April; outcome by 19 May 2027.",
+    "programStart": "1 September 2027"
    },
    "procedure": [
-    "Check the Hardiman research themes and supervisors.",
-    "Apply online when the call reopens in early December."
+    "Find an eligible primary supervisor at the University of Galway and send an expression of interest by 8 January 2027 (17:00 Irish time).",
+    "Send the completed application forms to your supervisor by 2 February 2027 (17:00).",
+    "Your supervisor submits the application by 5 February 2027, 17:00 Irish time."
    ],
    "urls": {
-    "info": "https://universityofgalway.ie/hardiman-scholarships/",
-    "apply": null,
+    "info": "https://www.universityofgalway.ie/galwayphd/",
+    "apply": "https://www.universityofgalway.ie/galwayphd/",
     "sources": [
      {
-      "label": "University of Galway — Hardiman Scholarships",
+      "label": "University of Galway — Government of Ireland Scholarships (PhD)",
+      "url": "https://www.universityofgalway.ie/galwayphd/"
+     },
+     {
+      "label": "University of Galway news — 2027 programme launched (2 Dec 2026)",
+      "url": "https://www.universityofgalway.ie/about-us/news-and-events/news-archive/2026/december/university-of-galway-government-of-ireland-scholarships-phd-programme-for-2027-is-launched.html"
+     },
+     {
+      "label": "University of Galway — Hardiman Scholarships (former page)",
       "url": "https://universityofgalway.ie/hardiman-scholarships/"
      }
     ]
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-18",
-    "notes": "From University of Galway’s Hardiman Scholarships page."
+    "lastChecked": "2026-12-23",
+    "notes": "From the Galway PhD programme page and the university news release of 2 December 2026."
    }
   },
   {
