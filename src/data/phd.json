@@ -115,7 +115,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-25",
     "notes": "From ISTA’s PhD application page and graduate school homepage."
    }
   },
@@ -300,7 +300,7 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-25",
     "notes": "From EMBL’s International PhD Programme application page."
    }
   },
@@ -1955,7 +1955,7 @@
    }
   },
   {
-   "statusOverride": "varies",
+   "statusOverride": null,
    "warnings": [
     "The Research Path carries a post-graduation work commitment."
    ],
@@ -1984,11 +1984,11 @@
    "funding": "Research Path: Tier I–II full tuition + AED 20,000 a month basic (plus up to AED 20,000/10,000 extra subject to approval); Tier III 75% tuition + AED 20,000. Study Path: Tier I full tuition + AED 4,000 a month and free housing; lower tiers partial waivers. Medical insurance, visa fees and flights (subject to approval) for full-time international students.",
    "duration": "Set by the programme; reassessed annually",
    "dates": {
-    "cycle": "With admission",
+    "cycle": "Fall 2027 entry",
     "cycleConfirmed": true,
     "opens": null,
-    "deadline": null,
-    "deadlineNote": "No separate scholarship application — check Khalifa University graduate admission deadlines.",
+    "deadline": "2027-02-01",
+    "deadlineNote": "Fall 2027 postgraduate admissions are open for PhD programmes, with applications accepted until 1 February 2027 (no time stated). There is no separate scholarship application — scholarships are considered with the PhD admission application.",
     "programStart": null
    },
    "procedure": [
@@ -2007,8 +2007,8 @@
    },
    "verification": {
     "level": "official",
-    "lastChecked": "2026-11-25",
-    "notes": "From Khalifa University’s PhD scholarship page."
+    "lastChecked": "2026-12-25",
+    "notes": "Scholarship tiers from Khalifa University’s PhD scholarship page; Fall 2027 deadline from its Postgraduate Admissions page (checked 2026-12-25)."
    }
   },
   {

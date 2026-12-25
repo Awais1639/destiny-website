@@ -147,7 +147,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-25",
    "notes": "Deadline and coverage taken from a university notice and British Council page. Confirm details on chevening.org."
   },
   "warnings": [
@@ -232,7 +232,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-21",
+   "lastChecked": "2026-12-25",
    "notes": "Allowances, age limits and example dates checked against a participating university's official page. Each institution publishes its own process."
   },
   "warnings": [
@@ -285,8 +285,8 @@
    "cycle": "2027/28",
    "cycleConfirmed": true,
    "opens": null,
-   "deadline": "2027-01-15",
-   "deadlineNote": "The official 2027/28 calls (bachelor’s, master’s, one-tier master’s, non-degree and postgraduate specialist programmes, and the separate doctoral call) say applications must be submitted in the online system by 15 January 2027, 2 p.m. Central European Time — the same deadline for doctoral applicants. Applicants must also be nominated by their Sending Partner (for Pakistan, through HEC). Stipendium Hungaricum announced on 14 December 2026 that applications are open; the calls do not state an exact opening date.",
+   "deadline": "2027-02-01",
+   "deadlineNote": "On 22 December 2026 Stipendium Hungaricum announced that the application deadline for the 2027/2028 academic year has been extended to 1 February 2027, 2 p.m. Central European Time (originally 15 January 2027, 2 p.m. CET, in the 2027/28 calls, which gave the same deadline for doctoral applicants; the extension notice does not name individual levels). Applicants must also be nominated by their Sending Partner (for Pakistan, through HEC) — check HEC's own internal deadline. Applications opened in December 2026; the official stipendiumhungaricum.hu site is offline from 23 December 2026 to 4 January 2027, but the application system at apply.stipendiumhungaricum.hu stays available.",
    "programStart": "September (annually)"
   },
   "statusOverride": null,
@@ -315,13 +315,17 @@
     {
      "label": "Stipendium Hungaricum — Apply for the 2027/28 programme (14 Dec 2026)",
      "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    },
+    {
+     "label": "Stipendium Hungaricum — Application deadline extended to 1 February 2027 (22 Dec 2026)",
+     "url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants"
     }
    ]
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-21",
-   "notes": "Deadline, stipend, accommodation and insurance from the official 2027/28 Call for Applications PDF (December 2026); portal from the official site. Opening date of the online system not stated."
+   "lastChecked": "2026-12-25",
+   "notes": "Deadline extension from the official notice on apply.stipendiumhungaricum.hu (22 Dec 2026); stipend, accommodation and insurance from the official 2027/28 Call for Applications PDF (December 2026). Opening date of the online system not stated."
   },
   "warnings": [
    "Do not rely on the previous year's deadline — wait for the 2027/28 call.",
@@ -403,7 +407,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-21",
+   "lastChecked": "2026-12-25",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -477,7 +481,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-23",
+   "lastChecked": "2026-12-25",
    "notes": "Figures taken from the official 2026 GKS-G guidelines document. Expect updates in the 2027 guidelines."
   },
   "warnings": [
@@ -555,7 +559,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-21",
+   "lastChecked": "2026-12-25",
    "notes": "Pakistan application dates verified on the embassy page. Benefit amounts are not reproduced here — read the official guidelines."
   },
   "warnings": [
@@ -629,7 +633,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-21",
+   "lastChecked": "2026-12-25",
    "notes": "Coverage, eligibility and deadline from USEFP's official announcement for the 2027 programme."
   },
   "warnings": [
@@ -1649,7 +1653,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-25",
    "notes": "Eligibility, allowance and documents from the official MIS 2024 guidelines; current round status from the MOHE portal. Newer guidelines may change amounts."
   }
  },
@@ -1731,7 +1735,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-25",
    "notes": "Coverage, age limit and 2026 deadline from the official TIPP 2026 guidelines. Pakistan's eligibility and the 2027 call not confirmed."
   }
  },
@@ -2176,7 +2180,7 @@
    "cycleConfirmed": false,
    "opens": null,
    "deadline": null,
-   "deadlineNote": "Not published on the scholarship page — check Khalifa University's graduate admissions.",
+   "deadlineNote": "Khalifa University's postgraduate admissions page says Fall 2027 admissions are open for PhD programmes only, with applications accepted until 1 February 2027 (no time stated); master's applications have not opened yet. Scholarships are considered with the admission application.",
    "programStart": null
   },
   "procedure": [
@@ -2191,12 +2195,16 @@
     {
      "label": "Khalifa University — Postgraduate scholarships",
      "url": "https://ku.ac.ae/scholarships-postgraduate"
+    },
+    {
+     "label": "Khalifa University — Postgraduate Admissions",
+     "url": "https://www.ku.ac.ae/postgraduate-admissions"
     }
    ]
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-25",
    "notes": "Scholarship types and benefits from Khalifa University's official page; amounts and deadlines not published there."
   }
  },
@@ -2352,7 +2360,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-14",
+   "lastChecked": "2026-12-25",
    "notes": "Call dates, countries and stipend amounts from the MŠMT page and 2026 Guidelines."
   }
  },
@@ -3147,7 +3155,7 @@
    "cycleConfirmed": false,
    "opens": null,
    "deadline": null,
-   "deadlineNote": "The 2027/28 deadline was 16:00 GMT on Tuesday 8 December 2026; the 2028/29 call has not been announced.",
+   "deadlineNote": "The 2027/28 deadline was 16:00 GMT on Thursday 10 December 2026; the 2028/29 call has not been announced.",
    "programStart": null
   },
   "statusOverride": "unconfirmed",
@@ -3173,8 +3181,8 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-09",
-   "notes": "2027/28 call (closed 8 December 2026) checked on the CSC's official page; eligibility and funding are from the 2027/28 call. The 2028/29 call has not been announced."
+   "lastChecked": "2026-12-25",
+   "notes": "2027/28 call (closed 10 December 2026) checked on the CSC's official page; eligibility and funding are from the 2027/28 call. The 2028/29 call has not been announced."
   },
   "warnings": [
    "Only approved courses at participating UK universities are eligible.",
