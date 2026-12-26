@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Downloads each blog post's free stock photo (Unsplash or Pexels, named in the post's `image.url`)
- * into public/blog-img/ in three sizes, so the website serves the photos itself:
+ * Prepares the picture of each blog post in public/blog-img/ in three sizes, so the website serves it itself.
+ * Posts since 27 December 2026 have a cover designed in Canva: src/blog-covers/<slug>.jpg (only resized here).
+ * Older posts have a free stock photo (Unsplash or Pexels, named in the post's `image.url`), downloaded here:
  *   <slug>-sm.jpg  640×360  (cards)
  *   <slug>-lg.jpg  1280×720 (top of the post)
  *   <slug>-og.jpg  1200×630 (social sharing preview)
@@ -10,6 +11,8 @@
  * without a photo, and the next publish tries again.
  */
 import { readFileSync, readdirSync, existsSync, mkdirSync, writeFileSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import sharp from 'sharp';
 import { parse } from 'yaml';
 
 const dir = new URL('../src/blog/', import.meta.url);
@@ -28,10 +31,24 @@ const sized = (url, w, h) => {
   return u.href;
 };
 
-let got = 0, kept = 0, failed = 0;
+let got = 0, kept = 0, failed = 0, covers = 0;
+const coverDir = new URL('../src/blog-covers/', import.meta.url);
 for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith('.md')) : []) {
   const slug = f.replace(/\.md$/, '');
   const m = readFileSync(new URL(f, dir), 'utf8').match(/^---\n([\s\S]*?)\n---/);
+  const cover = new URL(`${slug}.jpg`, coverDir);
+  if (existsSync(cover)) {
+    const buf = readFileSync(cover);
+    const mark = 'canva ' + createHash('sha256').update(buf).digest('hex');
+    const marker = new URL(`${slug}.txt`, marks);
+    const done = existsSync(marker) && readFileSync(marker, 'utf8') === mark && Object.keys(SIZES).every((k) => existsSync(new URL(`${slug}-${k}.jpg`, out)));
+    if (!done) {
+      for (const [k, [w, h]] of Object.entries(SIZES)) writeFileSync(new URL(`${slug}-${k}.jpg`, out), await sharp(buf).resize(w, h, { fit: 'cover' }).jpeg({ quality: 82, mozjpeg: true }).toBuffer());
+      writeFileSync(marker, mark);
+    }
+    covers++;
+    continue;
+  }
   const url = m ? parse(m[1])?.image?.url : undefined;
   if (!url) continue;
   if (!HOSTS.test(url)) { console.warn(`WARNING ${f}: image.url must be on images.unsplash.com or images.pexels.com — skipped`); failed++; continue; }
@@ -58,4 +75,4 @@ for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith('.md
   }
   if (ok) writeFileSync(marker, url);
 }
-console.log(`[blog images] downloaded ${got}, already present ${kept}, failed ${failed}`);
+console.log(`[blog images] downloaded ${got}, already present ${kept}, failed ${failed}, Canva covers ${covers}`);

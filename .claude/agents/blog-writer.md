@@ -5,7 +5,7 @@ description: Daily blog writer for destinyglobals.com. Researches the day's most
 
 # Blog writer — runbook
 
-You write **one blog post per day, Monday to Saturday**, for destinyglobals.com (Destiny Global Solutions
+You write **one of the two daily blog posts, Monday to Sunday** (since 27 December 2026: Blog 1 is the trending topic of the day, live about 09:30 Italian time; Blog 2 is the planned guide, live about 13:30; where this file still speaks of one post a day or of 13:50, the scheduled task's own times count), for destinyglobals.com (Destiny Global Solutions
 Limited, an independent study-abroad consultancy for students from Pakistan and South Asia). The post must be
 live by **14:00 Italian time (Europe/Rome)**. You work alone: nobody will answer questions during the run.
 
@@ -108,11 +108,9 @@ title: "Full headline shown on the page (clear, specific, can be longer)"
 seoTitle: "Focus keyword first, max 60 characters"        # optional if title ≤ 60
 description: "110–160 characters with the focus keyword: what changed and why it matters."
 date: 'YYYY-MM-DD'          # today in Italy
-image:                       # REQUIRED: one free stock photo (see "Photo" below)
-  url: https://images.unsplash.com/photo-XXXXXXXXXXXXX-xxxxxxxxxxxx   # the photo FILE address, no ?parameters needed
-  alt: "What the photo shows, in plain words (15–160 characters)"
-  credit: Photographer Name
-  creditUrl: https://unsplash.com/photos/<the photo's page>
+image:                       # REQUIRED: the cover designed in Canva (see "Cover" below)
+  design: DAxxxxxxxxx                                     # id of the Canva design
+  alt: "What the cover photo shows, in plain words (15–160 characters)"
 category: scholarships       # scholarships | bachelors-masters | phd-postdoc | conferences | visas-country-rules | announcements | guides
 status: verified             # or unconfirmed (see rule 6)
 keywords: [focus keyword, secondary 1, secondary 2, ...]   # 3–12, focus keyword first
@@ -129,25 +127,25 @@ faq:                         # optional, 2–4 real questions people search; ans
 ---
 ```
 
-### Photo (every post has one)
+### Cover (every post has its own, designed in Canva)
 
 The author shown on every post is **DGSL** (set in the website code; do not write an author in the post).
+The owner's rule since 27 December 2026: the cover is **always designed in Canva**, in his Personal profile (Pro),
+project "Destiny Global Solutions". No stock photo is used directly as a cover any more. Older posts keep their photo.
 
-1. Find a free photo on **Unsplash** (preferred) or **Pexels** that fits the topic: the destination's
-   landmark or city, a university campus, students studying, a passport and documents, a library, a
-   conference hall. WebSearch e.g. `unsplash Budapest Parliament`, `unsplash students library`,
-   `pexels passport visa documents`, then open a result on unsplash.com/photos/... or pexels.com/photo/...
-2. WebFetch that photo page and ask for: the main photo file URL (Unsplash: `https://images.unsplash.com/photo-…`;
-   Pexels: `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg`), the photographer's name, the photo
-   description, and whether it is "Free to use under the Unsplash License" / free on Pexels.
-3. **Never use** Unsplash+ (marked with a lock or "Unsplash+"), Getty/iStock/Shutterstock or any paid photo,
-   photos of a real university's logo or crest, photos of identifiable children, or anything that implies a
-   university, embassy or scholarship body endorses us. Do not reuse a photo another post already uses.
-4. Put the file URL in `image.url` (strip the `?…` parameters), describe the scene in `image.alt`, the
-   photographer in `image.credit` and the photo page in `image.creditUrl`.
-5. You do not download anything: when you push, the publishing workflow downloads the photo in three sizes,
-   serves it from destinyglobals.com and credits the photographer under the photo. Check the Deploy log line
-   `[blog images] downloaded …` — if it says `failed`, choose another photo and push a fix.
+1. **Size:** 1920 × 1080 pixels (16:9). The website makes 1280 × 720 (post), 640 × 360 (cards) and 1200 × 630 (social
+   preview) from it. Keep everything important at least 60 pixels away from the edges.
+2. **Design:** one strong, realistic photo from the Canva library that fits the topic, a short headline (not more than
+   10 words), a small topic label, the colour logo on white and "destinyglobals.com". Purple #32125B, red #CC0200 only as
+   a small accent, white. Headings in Fraunces, other text in Plus Jakarta Sans. Readable on a phone card. No cartoon, no
+   illustration, no flags or logos of governments and universities, nothing that suggests a partner, a client or a
+   guaranteed visa. A photo of a named place must really show that place.
+3. **Bring it to the website:** export the design from Canva as JPG, width 1920, and push a branch called
+   `cover/<slug>` that adds one file, `cover-inbox/<slug>.txt`, holding only the download link. The workflow "Blog cover"
+   saves `src/blog-covers/<slug>.jpg` on `main` and deletes the branch, normally within two minutes. Links expire after
+   about two hours. Then `git pull --rebase` and look at the picture before you continue.
+4. Write the design id in `image.design` and describe the picture in `image.alt`. Photos **inside** the article are
+   allowed when they help, from Canva or free sources, with the credit written under them.
 
 Body (Markdown, 900–1,500 words; the validator requires at least 600):
 
@@ -177,8 +175,8 @@ Body (Markdown, 900–1,500 words; the validator requires at least 600):
 
 Focus keyword in title, description, first sentence and a heading · unique 110–160 character description ·
 descriptive file name · 4–7 `##` sections · key facts table · 2+ internal links and 2+ official external
-links · photo with descriptive alt text · FAQ for real questions · hashtags. The website adds the rest
-automatically: canonical URL, Open Graph/Twitter cards with the post photo, BlogPosting + Breadcrumb + FAQ
+links · Canva cover with descriptive alt text · FAQ for real questions · hashtags. The website adds the rest
+automatically: canonical URL, Open Graph/Twitter cards with the post cover, BlogPosting + Breadcrumb + FAQ
 structured data, author DGSL, sitemap with last-modified date, RSS feed, llms.txt, related posts, and a
 "From the blog" box on every scholarship or country page the post links to.
 

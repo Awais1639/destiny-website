@@ -21,15 +21,19 @@ export interface BlogFrontmatter {
   faq?: { q: string; a: string }[];
   status?: 'verified' | 'unconfirmed';
   draft?: boolean;
-  /** Free stock photo (Unsplash or Pexels). Downloaded at publish time by scripts/fetch-blog-images.mjs and served from our own site. */
-  image?: { url: string; alt: string; credit: string; creditUrl: string };
+  /**
+   * Cover picture. Since 27 December 2026: a cover designed in Canva, stored as src/blog-covers/<slug>.jpg
+   * (`design` = Canva design id). Older posts: a free stock photo (Unsplash or Pexels) named in `url`.
+   * Both are turned into three sizes at publish time by scripts/fetch-blog-images.mjs.
+   */
+  image?: { design?: string; url?: string; alt: string; credit?: string; creditUrl?: string };
 }
 
 /** Author shown on every post. */
 export const BLOG_AUTHOR = 'DGSL';
 
 /** Self-hosted image files for a post (present only when the download step has run). */
-export interface PostImage { alt: string; credit: string; creditUrl: string; source: 'Unsplash' | 'Pexels'; sm: string; lg: string; og: string; w: number; h: number }
+export interface PostImage { alt: string; credit?: string; creditUrl?: string; source: 'Unsplash' | 'Pexels' | 'Canva'; sm: string; lg: string; og: string; w: number; h: number }
 export const IMG_SIZES = { sm: [640, 360], lg: [1280, 720], og: [1200, 630] } as const;
 
 interface MdModule {
@@ -83,10 +87,10 @@ export const posts: Post[] = Object.entries(mods)
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
 function imgFor(slug: string, im?: BlogFrontmatter['image']): PostImage | undefined {
-  if (!im?.url || !['sm', 'lg', 'og'].every((k) => files.has(`${slug}-${k}.jpg`))) return undefined;
+  if (!(im?.url || im?.design) || !['sm', 'lg', 'og'].every((k) => files.has(`${slug}-${k}.jpg`))) return undefined;
   return {
     alt: im.alt, credit: im.credit, creditUrl: im.creditUrl,
-    source: /pexels\.com/.test(im.url) ? 'Pexels' : 'Unsplash',
+    source: im.design ? 'Canva' : /pexels\.com/.test(im.url ?? '') ? 'Pexels' : 'Unsplash',
     sm: `/blog-img/${slug}-sm.jpg`, lg: `/blog-img/${slug}-lg.jpg`, og: `/blog-img/${slug}-og.jpg`,
     w: IMG_SIZES.lg[0], h: IMG_SIZES.lg[1],
   };

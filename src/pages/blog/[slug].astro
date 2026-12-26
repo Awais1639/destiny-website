@@ -38,7 +38,7 @@ const ld: Record<string, unknown>[] = [
     keywords: p.keywords.join(', '),
     wordCount: p.words,
     image: p.img
-      ? { '@type': 'ImageObject', url: new URL(url(p.img.lg), site).href, width: p.img.w, height: p.img.h, caption: p.img.alt, creditText: `${p.img.credit} / ${p.img.source}` }
+      ? { '@type': 'ImageObject', url: new URL(url(p.img.lg), site).href, width: p.img.w, height: p.img.h, caption: p.img.alt, creditText: p.img.credit ? `${p.img.credit} / ${p.img.source}` : 'Destiny Global Solutions Limited' }
       : new URL(url('/og-image.png'), site).href,
     ...(p.img ? { thumbnailUrl: new URL(url(p.img.sm), site).href } : {}),
     author: { '@type': 'Organization', name: BLOG_AUTHOR, alternateName: cfg.companyName, url: new URL(url('/about/'), site).href },
@@ -101,7 +101,7 @@ if (p.faq?.length) {
       {p.img && (
         <figure class="bp-hero">
           <img src={url(p.img.lg)} srcset={`${url(p.img.sm)} 640w, ${url(p.img.lg)} 1280w`} sizes="(min-width: 1024px) 760px, 100vw" width={p.img.w} height={p.img.h} alt={p.img.alt} fetchpriority="high" decoding="async" />
-          <figcaption>Photo: <a href={p.img.creditUrl} target="_blank" rel="noopener noreferrer">{p.img.credit}</a> on {p.img.source}</figcaption>
+          {p.img.credit && p.img.creditUrl && <figcaption>Photo: <a href={p.img.creditUrl} target="_blank" rel="noopener noreferrer">{p.img.credit}</a> on {p.img.source}</figcaption>}
         </figure>
       )}
       <Content />

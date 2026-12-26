@@ -75,8 +75,21 @@ for (const f of files) {
     if (!existsSync(new URL(`../src/pages${r.href}`, import.meta.url)) && !existsSync(new URL('../dist' + r.href + 'index.html', import.meta.url))) W(`related page ${r.href} was not found in src/pages or the last build — check the path`);
   }
   const im = fm.image;
-  if (!im || typeof im !== 'object') E('"image" is required: a free Unsplash or Pexels photo with url, alt, credit and creditUrl');
-  else {
+  if (!im || typeof im !== 'object') E('"image" is required: a Canva cover ("design" and "alt", file src/blog-covers/<slug>.jpg)');
+  else if (im.design !== undefined || String(fm.date) >= '2026-12-27') {
+    // Canva cover (the rule for every post since 27 December 2026)
+    if (!/^D[A-Za-z0-9_-]{10}$/.test(String(im.design ?? ''))) E('image.design must be the id of the Canva design of the cover (starts with "D")');
+    if (im.url !== undefined) E('image.url is only for older posts with a stock photo; a Canva cover needs only "design" and "alt"');
+    const alt = String(im.alt ?? '');
+    if (alt.length < 15 || alt.length > 160) E(`image.alt must describe the cover in 15–160 characters (it is ${alt.length})`);
+    const cover = new URL(`../src/blog-covers/${slug}.jpg`, import.meta.url);
+    if (!existsSync(cover)) E(`src/blog-covers/${slug}.jpg is missing — bring the Canva cover in with the "Blog cover" workflow (see .claude/agents/blog-writer.md)`);
+    else {
+      const b = readFileSync(cover);
+      if (b[0] !== 0xff || b[1] !== 0xd8 || b.length < 20000) E(`src/blog-covers/${slug}.jpg is not a complete JPG file`);
+    }
+    if (im.design && seenImages.has(im.design)) E(`same Canva design as ${seenImages.get(im.design)} — every post needs its own cover`); else seenImages.set(im.design, f);
+  } else {
     if (!/^https:\/\/images\.unsplash\.com\/photo-[A-Za-z0-9-]+(\?.*)?$/.test(im.url ?? '') && !/^https:\/\/images\.pexels\.com\/photos\/\d+\/[^\s]+\.(jpe?g|png)(\?.*)?$/i.test(im.url ?? '')) E(`image.url must be the photo file on images.unsplash.com (…/photo-…) or images.pexels.com (…/photos/<id>/…jpeg) — ${im.url}`);
     const alt = String(im.alt ?? '');
     if (alt.length < 15 || alt.length > 160) E(`image.alt must describe the photo in 15–160 characters (it is ${alt.length})`);
