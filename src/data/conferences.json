@@ -1185,7 +1185,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-28",
         "notes": "Call status and IAC 2027 dates from iafastro.org; deadline and coverage from the 2027 ESL Handbook (re-checked 2026-11-27)."
       }
     },
@@ -1255,7 +1255,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-21",
+        "lastChecked": "2026-12-28",
         "notes": "Eligibility and coverage from the official FAQ (2026 edition, not yet updated for 2027). 2027 application window (1–31 March 2027) from the official scholarship programme page (checked 2026-12-21)."
       }
     },
@@ -1582,7 +1582,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-28",
         "notes": "From IAP's 2026 call; event placeholder October 2027."
       }
     },
@@ -1731,7 +1731,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-23",
+        "lastChecked": "2026-12-28",
         "notes": "2027 travel-grant dates from us.pycon.org/2027/attend/travel-grants/ (\"PyCon US 2027 Travel Grant applications are open!\"; opened 15 Dec 2026, close 19 Feb 2027 23:59:59 US Eastern) and the PyCon blog post of 15 Dec 2026. Coverage amounts for 2027 are not stated; the funding line describes 2026. Checked 2026-12-18."
       }
     },
@@ -1873,7 +1873,7 @@
       },
       "verification": {
         "level": "official",
-        "lastChecked": "2026-12-18",
+        "lastChecked": "2026-12-28",
         "notes": "Rules from the 2025 edition; 2027 Forum confirmed on the HKLF site, dates not yet published. Event placeholder November 2027."
       }
     },
@@ -2160,6 +2160,149 @@
         "level": "official",
         "lastChecked": "2026-12-14",
         "notes": "Event dates, grant coverage, eligibility, membership cut-off and deadline from the EACR travel-grants page for this conference."
+      }
+    },
+    {
+      "warnings": [
+        "You must be first author of an abstract or clinical case accepted for Heart Failure 2027.",
+        "You must be a member of the HFA Young Community (the grants page does not state how to join or any cost — check on the ESC website)."
+      ],
+      "addedOn": "2026-12-28",
+      "statusOverride": null,
+      "slug": "esc-heart-failure-2027-london-travel-grants",
+      "title": "Heart Failure 2027 (London) — HFA travel grants",
+      "provider": "Heart Failure Association (HFA) of the European Society of Cardiology (ESC)",
+      "providerType": "international",
+      "countries": [
+        "united-kingdom"
+      ],
+      "kinds": [
+        "academic"
+      ],
+      "audience": [
+        "students",
+        "phd-students",
+        "postdocs",
+        "professionals"
+      ],
+      "support": "travel-grant",
+      "event": {
+        "start": "2027-05-22",
+        "end": "2027-05-25",
+        "location": "London, United Kingdom (and online)",
+        "online": true
+      },
+      "summary": "The ESC Heart Failure Association’s annual congress. Travel grants give presenters who have little or no access to funding free on-site registration and a €400 travel allowance.",
+      "fields": "Cardiology, heart failure, cardiovascular research",
+      "eligibility": [
+        "First author of an abstract or clinical case accepted for presentation at Heart Failure 2027.",
+        "Member of the HFA Young Community.",
+        "Selection favours younger applicants, applicants from low-income countries (World Bank list), top-graded abstracts and non-clinicians."
+      ],
+      "nationalities": "All; applicants from low-income countries (World Bank list) are given priority. The page does not name individual countries.",
+      "funding": "Free on-site registration to Heart Failure 2027 in London plus a travel allowance of €400.",
+      "dates": {
+        "cycle": "Heart Failure 2027",
+        "cycleConfirmed": true,
+        "opens": "2026-10-20",
+        "deadline": "2027-03-05",
+        "deadlineNote": "Applications 20 October 2026 – 5 March 2027 (no closing time stated). Results are emailed in mid-March 2027.",
+        "programStart": "22 May 2027"
+      },
+      "procedure": [
+        "Submit an abstract or clinical case to Heart Failure 2027 and make sure you are its first author.",
+        "Join the HFA Young Community.",
+        "Apply with the ESC online form before 5 March 2027."
+      ],
+      "urls": {
+        "info": "https://www.escardio.org/events/congresses/heart-failure/registration/grants/",
+        "apply": "https://myesc.escardio.org/esc_application_form?formid=a4GTo000000EFon",
+        "sources": [
+          {
+            "label": "ESC — Heart Failure 2027 travel grants",
+            "url": "https://www.escardio.org/events/congresses/heart-failure/registration/grants/"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-28",
+        "notes": "Eligibility, coverage, application window and congress dates from the ESC Heart Failure 2027 grants page (modified 25 Nov 2026)."
+      }
+    },
+    {
+      "warnings": [
+        "Only EAN Resident & Research (RRFS) or Student Members from EAN Institutional Member countries, or from the 14 non-European countries listed, can apply — Pakistan is not on the list.",
+        "Bursaries are awarded on abstract quality; you must tick the bursary box when submitting your abstract."
+      ],
+      "addedOn": "2026-12-28",
+      "statusOverride": null,
+      "slug": "ean-congress-2027-gothenburg-bursaries",
+      "title": "EAN Congress 2027 (Gothenburg) — bursaries for young neurologists",
+      "provider": "European Academy of Neurology (EAN)",
+      "providerType": "international",
+      "countries": [
+        "sweden"
+      ],
+      "kinds": [
+        "academic"
+      ],
+      "audience": [
+        "students",
+        "phd-students",
+        "postdocs"
+      ],
+      "support": "travel-grant",
+      "event": {
+        "start": "2027-06-12",
+        "end": "2027-06-15",
+        "location": "Svenska Mässan, Gothenburg, Sweden",
+        "online": false
+      },
+      "summary": "The 13th Congress of the European Academy of Neurology. Up to 240 bursaries give young presenting authors free registration and up to four nights of hotel accommodation.",
+      "fields": "Neurology, neuroscience, movement disorders",
+      "eligibility": [
+        "EAN Resident & Research (RRFS) Member or Student Member — residents/neurologists in training, research fellows, PhD students in neurology, or up to 3 years beyond the latest degree (MD, PhD); or undergraduate medical/neuroscience students.",
+        "From an EAN Institutional Member country, or from Algeria, Brazil, Egypt, Ethiopia, Jordan, Lebanon, Libya, Mauritania, Morocco, Nepal, Palestine, South Africa, Syria or Tunisia.",
+        "Presenting author of an abstract submitted by the deadline (late-breaking abstracts are not eligible); one bursary per abstract."
+      ],
+      "nationalities": "EAN Institutional Member countries plus Algeria, Brazil, Egypt, Ethiopia, Jordan, Lebanon, Libya, Mauritania, Morocco, Nepal, Palestine, South Africa, Syria and Tunisia. Pakistan is not listed.",
+      "funding": "Free congress registration and up to four nights of hotel accommodation (valued by EAN at up to €1,150). Not paid in cash; travel is not covered.",
+      "dates": {
+        "cycle": "EAN 2027",
+        "cycleConfirmed": true,
+        "opens": null,
+        "deadline": "2027-01-14",
+        "deadlineNote": "Apply by Thursday 14 January 2027, 23:59 CET, by ticking the bursary box in the abstract submission. EAN membership must be confirmed first (allow up to 10 working days). Results come before the early-registration deadline of 14 April 2027.",
+        "programStart": "12 June 2027"
+      },
+      "procedure": [
+        "Become an EAN RRFS or Student Member (allow up to 10 working days for confirmation).",
+        "Submit your abstract as presenting author and tick the bursary box.",
+        "Do this before 14 January 2027, 23:59 CET."
+      ],
+      "urls": {
+        "info": "https://www.ean.org/congress2027/abstracts/bursaries",
+        "apply": null,
+        "sources": [
+          {
+            "label": "EAN 2027 — Bursaries",
+            "url": "https://www.ean.org/congress2027/abstracts/bursaries"
+          },
+          {
+            "label": "EAN 2027 — Abstract FAQs",
+            "url": "https://www.ean.org/congress2027/abstracts/faqs"
+          },
+          {
+            "label": "EAN 2027 — First announcement (Gothenburg)",
+            "url": "https://www.ean.org/fileadmin/user_upload/ean/Congress-2027/EAN_First_Announcement_Gothenburg_100x210_WEB__1_.pdf"
+          }
+        ]
+      },
+      "verification": {
+        "level": "official",
+        "lastChecked": "2026-12-28",
+        "notes": "Coverage, eligibility, country list and deadline from the EAN 2027 bursaries page and FAQs; dates and venue from the EAN 2027 first announcement."
       }
     }
   ],

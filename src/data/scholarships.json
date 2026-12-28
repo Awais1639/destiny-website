@@ -232,7 +232,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-25",
+   "lastChecked": "2026-12-28",
    "notes": "Allowances, age limits and example dates checked against a participating university's official page. Each institution publishes its own process."
   },
   "warnings": [
@@ -407,7 +407,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-25",
+   "lastChecked": "2026-12-28",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -481,7 +481,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-25",
+   "lastChecked": "2026-12-28",
    "notes": "Figures taken from the official 2026 GKS-G guidelines document. Expect updates in the 2027 guidelines."
   },
   "warnings": [
@@ -1888,7 +1888,7 @@
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-12-18",
+   "lastChecked": "2026-12-28",
    "notes": "Fellowship benefits checked on KAUST's official fees & funding page. Fall 2027 Round 2 dates (28 Sep 2026 – 3 Jan 2027) checked on KAUST's admission timelines page; KAUST says they are tentative."
   }
  },
