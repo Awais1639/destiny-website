@@ -398,7 +398,7 @@
    "notes": "Monthly figure calculated by us from the official rule (75% of minimum wage)."
   },
   {
-   "checked": "2026-11-20",
+   "checked": "2026-12-30",
    "level": "official",
    "defaultMonths": 12,
    "maxMonths": 12,
@@ -407,12 +407,12 @@
    "name": "Netherlands",
    "currency": "EUR",
    "unit": "month",
-   "amount": 1130.77,
-   "summary": "The 'study norm' for university and HBO students in 2026 — usually 12 months' worth deposited with your university.",
+   "amount": 1167.64,
+   "summary": "The 'study norm' for university and HBO students from 1 January 2027 — usually 12 months' worth deposited with your university.",
    "plus": "Tuition is separate. The amount changes every 1 January.",
    "source": {
-    "label": "IND — required amounts (study)",
-    "url": "https://ind.nl/en/required-amounts-income-requirements"
+    "label": "IND — required amounts for 2027",
+    "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
    }
   },
   {
