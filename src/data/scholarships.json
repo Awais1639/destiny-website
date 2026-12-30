@@ -324,7 +324,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-25",
+   "lastChecked": "2026-12-30",
    "notes": "Deadline extension from the official notice on apply.stipendiumhungaricum.hu (22 Dec 2026); stipend, accommodation and insurance from the official 2027/28 Call for Applications PDF (December 2026). Opening date of the online system not stated."
   },
   "warnings": [
@@ -407,7 +407,7 @@
   },
   "verification": {
    "level": "official",
-   "lastChecked": "2026-12-28",
+   "lastChecked": "2026-12-30",
    "notes": "Benefits, age limits and minimum grades verified on official YTB pages. 2027 dates await the official call."
   },
   "warnings": [
@@ -919,10 +919,10 @@
   "documents": null,
   "dates": {
    "cycle": "2027/28",
-   "cycleConfirmed": false,
-   "opens": null,
-   "deadline": null,
-   "deadlineNote": "Usual pattern: apply for master's admission via University Admissions in Sweden (mid-October to mid-January), then apply for the SI scholarship in February. 2027/28 dates not yet confirmed here.",
+   "cycleConfirmed": true,
+   "opens": "2027-02-08",
+   "deadline": "2027-02-24",
+   "deadlineNote": "SI's official 2027/2028 dates: the scholarship application portal is open 8–24 February 2027 and closes on 24 February 2027 at 14:59 CET. You must first apply for an eligible master's programme through University Admissions in Sweden (earlier deadline). Admission results 1 April 2027; successful candidates listed on si.se on 22 April 2027; offers must be accepted by 29 April 2027.",
    "programStart": "August/September"
   },
   "statusOverride": null,
@@ -939,13 +939,21 @@
     {
      "label": "Swedish Institute — SISGP brochure (Asia)",
      "url": "https://cms.sharingsweden.se/material/scholarship-brochure-asia/si-sgp_brochure_asia"
+    },
+    {
+     "label": "Swedish Institute — Important dates, SI scholarships calls for application 2027/2028",
+     "url": "https://apply-scholarships.si.se/news/new/6-important-dates-si-scholarships-calls-application-academic-year-20272028"
+    },
+    {
+     "label": "Swedish Institute — Eligible master's programmes for SISGP 2027/2028 (PDF)",
+     "url": "https://si.se/app/uploads/2026/11/tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028-3.pdf"
     }
    ]
   },
   "verification": {
    "level": "partial",
-   "lastChecked": "2026-10-18",
-   "notes": "Benefits from the official SI brochure. Country eligibility for 2027/28 must be confirmed on si.se."
+   "lastChecked": "2026-12-30",
+   "notes": "2027/2028 application window (8–24 February 2027, closing 14:59 CET) from SI's official Important dates notice (published 22 Dec 2026). Benefits from the official SI brochure. Country eligibility for 2027/28 must be confirmed on si.se."
   },
   "warnings": [
    "Eligible countries can change between cycles.",
